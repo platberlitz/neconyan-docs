@@ -72,4 +72,6 @@ Export before updating or moving devices. Newer builds provide **Server → Upda
 
 [Import & Restore](../start/imports.md) selects particular libraries from a compatible folder or ZIP. It doesn't blindly restore every setting in an account archive. Individual formats have their own import controls.
 
+From 1.6.1, restoring a complete account from a ZIP or a folder also brings back its Mewmory stories and their recovery records. Before that, the restore skipped them without saying so.
+
 Time Machine snapshots, notebook history and Chat Archive organisation are helpful recovery tools with narrower scopes. Keep an independent backup even when you use them.

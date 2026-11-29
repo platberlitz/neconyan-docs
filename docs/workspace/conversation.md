@@ -134,6 +134,8 @@ A new Conversation picture defaults to **Send the image**. A new Roleplay pictur
 
 Conversation's summaries and memories are separate from Roleplay's [Mewmory](../helpers/mewmory.md). A fact remembered in one mode isn't proof it was carried into the other.
 
+**Remember group DMs in this solo DM**, in a DM's settings, lets a pal recall summaries from the group DMs they're in. A group DM has **Remember solo DMs in this group DM** the other way round. Both start off. From 1.6.1, the solo DM switch works for every active member of the group who turns it on. Each of them can recall the shared group summary, even when another member holds the group thread.
+
 !!! nori "Nori"
     Starting a new branch because I said something embarrassing is technically allowed. Calling it a research methodology is ambitious.
 

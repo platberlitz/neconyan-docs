@@ -20,7 +20,7 @@ Download the file ending in **-ios-unsigned.ipa** from the [release page](https:
 
 Imports keep going when you switch apps or lock the phone. Pick the backup with the app's **Import Backup ZIP** button, confirm, and the server takes it from there. Allow about twice the backup's size in free space while it's copied in.
 
-Replies keep going the same way. If you leave mid-reply, the page plays a silent sound until the reply is written, saved and its after-reply Agents have run. You might see 'Neconyan is finishing a reply' on the lock screen, and music from another app can pause until it's done. iOS can still close the app when the phone runs short of memory. [The iPhone setup notes](https://github.com/platberlitz/Neconyan/blob/staging/ios/README.md) cover the build and its limits.
+Replies keep going the same way. If you leave mid-reply, the page plays a silent sound until the reply is written, saved and its after-reply Agents have run. You might see 'Neconyan is finishing a reply' on the lock screen, and music from another app can pause until it's done. iOS can still close the app when the phone runs short of memory. From 1.6.1, the app also stays awake while after-reply Agents work between their own requests. When you come back, it only shows the recovery screen if the local server has really stopped. [The iPhone setup notes](https://github.com/platberlitz/Neconyan/blob/staging/ios/README.md) cover the build and its limits.
 
 If two starts in a row don't finish, the next load offers a safe start. On iPhone and iPad it turns low-memory mode on automatically unless you've set it off, and that setting is saved until you change it. The button then reads **Start without low-memory mode**. **Read crash report** works before the app loads. [Something went wrong](../help/troubleshooting.md#the-page-wont-open) lists the other buttons.
 
@@ -119,6 +119,8 @@ It uses more battery, shows a media notification and can pause music in other ap
 
 ## Away from home
 
-The local address above won't work from mobile data. Use HTTPS hosting that requires a sign-in, or a private network connection to your server. Don't open the example HTTP port directly to the internet. This local-network setup doesn't configure encrypted public hosting.
+The local address above won't work from mobile data. Use HTTPS hosting that requires a sign-in, or a private network connection to your server. Don't open the example HTTP port directly to the internet. This local-network setup doesn't configure encrypted public hosting. If you reach the server through your own domain or a tunnel, add that name to [the allowed host list](../help/troubleshooting.md#host-not-allowed) first.
+
+From 1.6.1, replies keep streaming behind a reverse proxy, a server that passes requests on to Neconyan. While a model thinks before answering, Neconyan sends a small keep-alive every 15 seconds so the proxy doesn't hold the reply back or close the connection.
 
 If the page loads but replies fail, your phone connection is working. Continue with [model connection troubleshooting](../help/troubleshooting.md#the-page-opens-but-the-model-wont-reply).

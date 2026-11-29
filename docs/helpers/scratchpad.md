@@ -31,6 +31,9 @@ Scratchpad is a side conversation for ideas, continuity checks and proposed edit
 !!! info "New in 1.6.0"
     The **Sharing**, **Replies** and **Setup** tabs under **Context**, problem checks, `/check` and `/why`, **App diagnostics**, **Neconyan source code**, **Share with the assistant**, **Try first**, **Undo** and **Change history**, **Queue follow-up**, **Talk mode**, **Compare with a second connection** and up to eight lorebooks in General are new in 1.6.0. I've reviewed this guide against [Neconyan 1.6.0](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.0) at commit **f03401f3** on 27 November 2026. They won't appear in 1.5.7.
 
+!!! info "New in 1.6.1"
+    **Show Dictate beside Send** and **Show Talk mode beside Send** are new in 1.6.1, and both buttons are off until you switch them on. I've reviewed this guide against the **1.6.1 staging candidate** at commit **4e8423f9** on 29 November 2026. 1.6.1 isn't published yet, so these won't appear in 1.6.0. The screenshots above are from 1.6.0, so they still show both buttons beside **Send**.
+
 ## Open a discussion
 
 1. Open **Scratchpad** from the workspace or chat tools, or **Ask Scratchpad** from a notebook note.
@@ -86,13 +89,15 @@ The rest of the message is sent as typed, and lines inside a code block are left
 
 ### Dictate a message or hear a reply {#dictation}
 
-Press **Dictate**, the microphone button beside Send, speak, then press **Stop and transcribe**. The words are added after anything already in the message box, and nothing is sent until you press Send. A recording stops by itself after two minutes. The button only appears in browsers that can record from a microphone.
+From 1.6.1, **Dictate** and **Talk mode** are off to begin with. Turn on **Show Dictate beside Send** or **Show Talk mode beside Send** under **Context → Setup → Dictation and voice** to add the button. Turning a switch off stops a recording or talk that's under way. While both are off, the **Dictation and voice** heading says **Off**. The switches only appear in browsers that can record from a microphone.
+
+Press **Dictate**, the microphone button beside Send, speak, then press **Stop and transcribe**. The words are added after anything already in the message box, and nothing is sent until you press Send. A recording stops by itself after two minutes.
 
 **Context → Setup → Dictation and voice → Transcription service** chooses who turns the recording into text. **This server (Whisper, no key needed)** is slow the first time while it fetches its speech model. OpenAI, Groq and Mistral use the key saved for that service and receive the recording.
 
 To listen instead, open an assistant reply's message actions and press **Read aloud**. It uses the text to speech voice mapped to that assistant's name. If there isn't one, it uses the default voice. It skips change cards, code blocks and link addresses. **Stop reading** stops it. Text to speech must be switched on with a voice chosen. If it isn't, the button says what's missing.
 
-From 1.6.0, **Talk mode** sits between **Dictate** and **Send** for a spoken back-and-forth. It shows **Listening…** and then **Hearing you…**. When you pause, your turn is transcribed with the same transcription service and sent, the reply is read aloud, and it listens again. **Send now** ends your turn early, **Interrupt** cuts a reply short and **End talk** stops. The microphone is released between turns, and talk mode stops by itself after 20 seconds without speech or three empty turns. **Talk mode pause** under **Context → Setup → Dictation and voice** picks how long a pause ends your turn: **Short**, **Normal** or **Patient**. With text to speech off, replies just appear as text.
+From 1.6.0, **Talk mode**, the speech bubbles button beside **Send**, is for a spoken back-and-forth. It shows **Listening…** and then **Hearing you…**. When you pause, your turn is transcribed with the same transcription service and sent, the reply is read aloud, and it listens again. **Send now** ends your turn early, **Interrupt** cuts a reply short and **End talk** stops. The microphone is released between turns, and talk mode stops by itself after 20 seconds without speech or three empty turns. **Talk mode pause** under **Context → Setup → Dictation and voice** picks how long a pause ends your turn: **Short**, **Normal** or **Patient**. With text to speech off, replies just appear as text.
 
 ## Add files and images {#scratchpad-attachments}
 

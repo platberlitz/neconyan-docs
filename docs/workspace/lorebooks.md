@@ -45,7 +45,7 @@ A constant or always-active entry behaves differently from a keyword-triggered o
 
 **Health**, beside **History** in the lorebook editor, lists duplicate keys, entries that can never activate, recursion loops, invalid patterns and other problems. From 1.6.0 it also lists **Damaged entries**, records the editor can't open because their data or ID is broken. Opening Health only checks; it doesn't rewrite anything. The lorebook editor now scrolls with the whole page instead of inside its own small box.
 
-Also from 1.6.0, when a chat links a lorebook that no longer exists, a **Missing lorebook links** notice names each one and says where the link comes from. Nothing loads from a missing book. Renaming or deleting a book in Lorebooks updates or removes every link to it, so the notice shouldn't follow your own changes.
+Also from 1.6.0, when a chat links a lorebook that no longer exists, a **Missing lorebook links** notice names each one and says where the link comes from. Nothing loads from a missing book. Renaming or deleting a book in Lorebooks updates or removes every link to it, so the notice shouldn't follow your own changes. From 1.6.1, the notice waits until a character has finished loading, so it doesn't leave out the reminder to import the card's own lorebook.
 
 ## Inclusion groups {#inclusion-groups}
 

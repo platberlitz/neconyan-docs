@@ -126,6 +126,8 @@ Start with **Settings → Chat & Writing**:
 
 From 1.6.0, thinking models get room to finish reasoning before they write the title. If naming fails, a **Could not name this chat automatically** message shows the reason once. That chat keeps its dated name and isn't tried again until the page reloads, so name it from the wand button in the chat bar or **Label current** in Chat History instead.
 
+From 1.6.1, that message is only for an answer Neconyan can't use as a title. When the request itself doesn't get through, for example after a timeout, a lost connection, a rate limit or a key problem, Neconyan logs it without a notice and tries again after the next message or reply.
+
 The message timer stops when the main reply finishes. It doesn't count Agent work afterwards. A cut-off reply keeps any text or thinking it received. It doesn't start after-reply Agents as though the answer had completed.
 
 If a reply finishes with thinking but no text, the bundled **Thinking Reply Recovery** Agent can write the missing reply from that thinking and pass it to your other after-reply Agents. It starts switched off; turn it on in Agents. A routine chat save while a long reply is being written no longer makes it skip, and the recovered prose is written into the chat.

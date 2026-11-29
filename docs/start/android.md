@@ -29,6 +29,8 @@ For replies, [connect an online provider or a local model service](connections.m
 
 Neconyan shows an ongoing notification with controls to return to the app or stop the server. The app keeps the phone awake only while the server is working, such as writing a reply or updating memory, and for 30 seconds afterwards. When it's idle, the phone can sleep as normal. Idle-time tasks such as automatic Conversation messages then wait until the phone wakes. If you want work to continue while the screen is off, check the app's background and battery settings in Android.
 
+From 1.6.1, replies and Agents keep going while the app is in the background, and Neconyan picks up a stalled reply as soon as you come back to it. The app no longer reloads your workspace, and loses a reply that's under way, after one missed check of its local server. It now waits for three missed checks in a row.
+
 Work the server has accepted can continue after the interface closes, but Android can still stop the whole app. If a provider request was interrupted and you don't know how it ended, don't assume repeating it is free. Check the task's status and your provider before retrying anything costly.
 
 !!! taro "Taro"
@@ -52,7 +54,7 @@ The app now recognises a lock left by its own earlier run and clears it. When it
 
 - **Try again** starts the server again.
 - **Save a backup of my data** saves a ZIP of your account folder: characters, chats, personas, lorebooks and settings. It works even though the server isn't running. Saved API keys are left out unless you choose **Include API keys**. Keep that file private if you do.
-- **Copy details for a bug report** copies the reason Android gave for stopping the server and the last lines of its log. From 1.2.4 it also includes the native server's stack size, and from 1.2.4.1 the decoded crash record and the most recent server requests. Paste the full report into a [GitHub issue](https://github.com/platberlitz/Neconyan/issues).
+- **Copy details for a bug report** copies the reason Android gave for stopping the server and the last lines of its log. From 1.2.4 it also includes the native server's stack size, and from 1.2.4.1 the decoded crash record and the most recent server requests. From 1.6.1 it also has a short record of warnings and errors from the page, with local addresses taken out. Paste the full report into a [GitHub issue](https://github.com/platberlitz/Neconyan/issues).
 - **Close Neconyan** stops the app.
 
 To bring the backup into another installation, such as Termux or a computer, open **Settings > System & Device > Import & Restore** there and choose **Import Backup ZIP**. It brings across chats, personas, character cards and lorebooks. Other settings, presets and API keys stay in the ZIP and aren't applied. Save the backup before you consider uninstalling, because uninstalling removes the app's data.
