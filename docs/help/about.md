@@ -10,22 +10,19 @@ This is the official Neconyan handbook, built with [Material for MkDocs](https:/
 
 ## Version and scope
 
-I reviewed the changed guides for [Neconyan 1.6.0](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.0) on **27 November 2026**, released at [`f03401f3`](https://github.com/platberlitz/Neconyan/tree/f03401f32a0d71e26a6e45836b7672e73df45bf3).
+I reviewed the changed guides against the **Neconyan 1.6.1 staging candidate** (commit [`4e8423f9`](https://github.com/platberlitz/Neconyan/tree/4e8423f9f56773833396181a3e3aea08dba46ed4)) on **29 November 2026**. 1.6.1 isn't published yet; [1.6.0 is the latest published release](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.0).
 
 This edition adds:
 
-- [who heard what](../workspace/roleplay.md#who-heard-what) in Roleplay group chats, with scene commands and macros, and a longer [Scene Director](../workspace/roleplay.md#run-a-group-scene) wait
-- Mewmory [following the scene](../helpers/mewmory.md#group-chats) in group chats
-- [Edit members](../workspace/conversation.md#open-or-create-a-conversation) and [lore in a conversation](../workspace/conversation.md#conversation-lore)
-- Scratchpad's [checks for cards, presets, lorebooks and the app](../helpers/scratchpad.md#check-a-card-preset-or-lorebook), [Try first and Undo](../helpers/scratchpad.md#try-or-undo), **Talk mode**, **Queue follow-up**, **Compare with a second connection** and the new **Context** tabs
-- the docked Companions panel, the Memory Shard editor and Plot Compass directions in [Agents](../helpers/agents.md)
-- **Auto roll** and **Auto send** for the [Dice Roller](../helpers/tools.md#dice-roller), whose guide now describes it as the Companion it has been since 1.5.0
-- [folder tabs and Sort with AI](../workspace/characters.md#folder-tabs) for characters
-- [lorebook Health and missing links](../workspace/lorebooks.md#lorebook-health), and [macro warnings](../macros/index.md#macro-warnings) under text fields
-- **Hide unsupported reasoning levels** for [Custom connections](../workspace/model-settings.md#reasoning-effort)
-- the [Server Memory (Node.js)](troubleshooting.md#server-memory) card, **What's new** on [Home](../workspace/index.md#tours-and-everyday-navigation), Turkish in the [Language list](../workspace/index.md#settings) and the Author's Note [full screen editor](../workspace/roleplay.md#authors-note)
+- [the allowed host list](troubleshooting.md#host-not-allowed), its one-time switch for older setups and pasted addresses, plus the new look for Neconyan's **Forbidden**, **Not found** and **Connection not secure** pages
+- Pura's [randomisers](../helpers/agents.md#randomisers) coming installed in Agents, and the [cap of four](../helpers/agents.md#order-and-dependencies) for Agents and Companions running together
+- Scratchpad's [Dictate and Talk mode](../helpers/scratchpad.md#dictation) buttons, which are off until you switch them on
+- notices that say why [a chat can't be saved](troubleshooting.md#chat-not-saved) or [the AI provider can't be reached](troubleshooting.md#the-page-opens-but-the-model-wont-reply), and every error and warning notice in the [browser console](troubleshooting.md#collect-a-useful-report)
+- automatic [chat naming](../workspace/roleplay.md#chat-and-writing-settings) trying again quietly when the request doesn't get through
+- replies that keep going in the background on [Android](../start/android.md#while-its-running) and [iPhone](../start/phone.md#use-the-standalone-iphone-app), and behind a [reverse proxy](../start/phone.md#away-from-home)
+- smaller fixes for [group DM memory](../workspace/conversation.md#pictures-and-memory), [missing lorebook links](../workspace/lorebooks.md#lorebook-health), [restoring Mewmory](backups.md#restore-deliberately) with a complete account and [reduced motion](../workspace/appearance.md#visual-toggles)
 
-The affected guides mark what needs 1.6.0. The 1.5.7 edition covered Author's Note and the guided actions in Simple Mode, Gallery deletion, Scratchpad picture batches, PixAI modes and BotSearcher's JanitorAI backup address. Notes for earlier versions still describe those releases.
+The affected guides mark what needs 1.6.1. The 1.6.0 edition covered who heard what in group chats and Mewmory following the scene, Conversation members and lore, Scratchpad's checks, Try first, Undo and Talk mode, the docked Companions panel, Dice Roller auto rolls, character folder tabs, lorebook Health, macro warnings, Custom reasoning levels, Server Memory, What's new and Turkish. Notes for earlier versions still describe those releases.
 
 The macro catalogue keeps its reviewed 7 October snapshot. The group scene macros new in 1.6.0, such as `{{groupPresent}}`, are described in the [Roleplay guide](../workspace/roleplay.md#who-heard-what) instead. The Scene Note starter and extension styling guide now carry the accent button guidance. The other extension examples are unchanged from their reviewed 7 October snapshots. The macro guides explain which replies are still built on the server and which macros those refuse. The newer Agent-only placeholders are documented separately and don't change the registered macro count.
 
@@ -34,6 +31,8 @@ The practical guides focus on common tasks and link to longer references when yo
 ## Screenshots and artwork
 
 I retook every workspace screenshot on a computer and a phone viewport on 27 November 2026 from the 1.6.0 release branch, whose app code matched [Neconyan at 73555b9c](https://github.com/platberlitz/Neconyan/tree/73555b9c888a11d32519b179e56c860b89ec6cff) apart from a later Conversation save fix that doesn't change how these screens look. I used the default Calico Dark colours, opaque panels and demonstration chats, notes and posts with the bundled assistants. The Proofreader example runs the real edit-history workflow with a fixed sample response from a local test service, not a live model conversation.
+
+I kept these screenshots for 1.6.1. The Agents and Scratchpad ones still show the 1.6.0 defaults: 41 agents without a Randomisers type, and the Dictate and Talk mode buttons beside Send.
 
 Miso, Taro and Nori use Neconyan's existing assistant artwork, with male, female and neutral variants. Their handbook dialogue is written guidance, not a live model conversation. Gender preferences stay in the browser when storage is available.
 

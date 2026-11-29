@@ -20,6 +20,8 @@ If another program is using that port, the terminal should report it. Stop the c
 
 On a phone, use the **computer's network address**, not localhost. Check that both devices share a network, the server is listening for network connections and the firewall permits access. Follow [the phone guide](../start/phone.md) for authentication and address allow-list settings.
 
+From 1.6.1, the **Connection not secure** and **Not found** pages have the same dark card and backflipping cat as **Session expired**. On **Not found**, the **Neconyan** name at the bottom links back to the app.
+
 ### If the address isn't on the allowed host list {#host-not-allowed}
 
 If a **Forbidden** page says Neconyan only opens at addresses on its allowed host list, the server turned away the name you typed. The check stops other websites reaching your server by pointing a name of theirs at it. `localhost`, `127.0.0.1` and your computer's IP address always open.
@@ -32,7 +34,9 @@ hostWhitelist:
     - st.example.com
 ```
 
-The page shows these lines with the name it refused. A leading dot, such as `.example.com`, also covers its subdomains. The file is the one on the **Using config path** line Neconyan prints when it starts. In Docker that line says `./config.yaml`, which is inside the container: the file to edit on your computer is `config.yaml` in the folder you mounted as the config folder (`docker/config/config.yaml` with the bundled `docker-compose.yml`).
+The page shows these lines with the name it refused. A leading dot, such as `.example.com`, also covers its subdomains. From 1.6.1, the page has a cat holding a stop sign, and long addresses wrap on a phone. The file is the one on the **Using config path** line Neconyan prints when it starts. In Docker that line says `./config.yaml`, which is inside the container: the file to edit on your computer is `config.yaml` in the folder you mounted as the config folder (`docker/config/config.yaml` with the bundled `docker-compose.yml`).
+
+From 1.6.1, a whole address pasted into the list, such as `https://st.example.com:8443/`, counts as its host name, here `st.example.com`. When Neconyan starts, the terminal notes the name it used for each pasted entry. Neconyan doesn't change your file, so you can tidy the entry up yourself. An entry that isn't a host name is ignored with a warning in the terminal, for example one with a user name or password in it, an address that doesn't start with `http://` or `https://`, or a `*` wildcard. Write `.example.com` instead of `*.example.com`. If `hosts` isn't written as a list, Neconyan warns and ignores it, so only localhost and IP addresses open.
 
 If your configuration came from an older version, where host checking was off, the first start after updating switches it on once and keeps the old file, comments included, beside it as **config.yaml.before-host-check**. To keep the check off, set `enabled: false` under `hostWhitelist`. It stays off after that, because the updated file also records the switch as `upgraded: true` under `hostWhitelist`. The copy doesn't have that line, so if you put the copy back and want the check to stay off, add `upgraded: true` under `hostWhitelist` in it, or set `enabled: false` in the updated file instead.
 
@@ -86,6 +90,8 @@ Open Connections and check the provider, model, key and endpoint. A loaded model
 | Context too large | Input size, history, lore, helper context and reserved reply space |
 
 Providers can use error codes differently. The returned message is more useful than the number alone.
+
+From 1.6.1, when Neconyan can't reach the AI provider at all, the notice says why: the provider refused the connection, its address wasn't found, it took too long, the connection dropped or its certificate wasn't accepted. If a provider or proxy only says something like 'Connection error.' or 'fetch failed', the notice adds that the problem is between Neconyan and the provider, and that Neconyan itself is still connected. The server log keeps the full error.
 
 ## A reply is taking a long time
 
@@ -142,6 +148,18 @@ Try [Search everything](../workspace/index.md#search-everything) with a distinct
 For Roleplay, check the selected character or group and saved chat history. Chat Archive can help find saved files, including orphaned files no longer linked to an existing card. Temporary chats aren't saved.
 
 For notes, check the notebook, Trash, history and save status. **Saved on this device only** isn't confirmation that another device can retrieve the note from the server.
+
+## A chat can't be saved {#chat-not-saved}
+
+From 1.6.1, a save that gets no answer is sent again for about 12 seconds, which covers a server restart or a dropped connection. The server treats a repeated save as the same one, so it can't land twice. If it still fails, **Chat could not be saved**, or **Group Chat could not be saved**, shows once for that chat rather than once per try, and says which of these went wrong:
+
+- Neconyan couldn't reach its server
+- it's still checking whether an earlier save went through
+- the server hit an error or turned the save down
+- the tab is out of date, or the saved copy changed somewhere else
+- something went wrong in the tab
+
+Only the first is about your connection. If you delete a message while the chat can't be saved, it goes back where it was, with its swipes, and a **Message not deleted** notice says why. Once saves work again, deleting works as normal.
 
 ## A chat import is refused
 
@@ -226,6 +244,8 @@ The card warns you before you save a cap lower than the current limit or more th
 ## Collect a useful report
 
 Open **Troubleshooting → Debugger** in the sidebar, reproduce the issue, then use **Diagnostic report** in **Extensions → Built-in → Debugger** to copy or download the report. Read it before sharing. The report omits several sensitive values, but screenshots and surrounding text may still include private information.
+
+From 1.6.1, Neconyan also writes every error and warning notice to the browser console, so the console has a record even after the notice closes. The same notice showing again is merged into the one on screen, and at most four error and warning notices show at a time. The rest wait their turn.
 
 Include the app version, device/browser, exact steps, expected result, actual result and error text. Add a screenshot if it explains a layout problem. Remove keys, passwords and private conversation content.
 

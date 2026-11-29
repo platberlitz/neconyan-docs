@@ -28,6 +28,9 @@ Agents do recurring jobs around a reply: add instructions, rewrite prose or keep
 !!! info "New in 1.6.0"
     The docked **Companions** panel, each Companion's own stop button, the Memory Shard editor, Plot Compass's numbered directions and the themed Level Up and stats cards come in Neconyan 1.6.0. I've reviewed this guide against [Neconyan 1.6.0](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.0) at commit **f03401f3** on 27 November 2026. They won't appear in 1.5.7.
 
+!!! info "New in 1.6.1"
+    Pura's randomisers coming installed, the **Randomisers** type and the cap of four for **Run together** are new in 1.6.1. I've reviewed this guide against the **1.6.1 staging candidate** at commit **4e8423f9** on 29 November 2026. 1.6.1 isn't published yet, so these won't appear in 1.6.0. The screenshots above are from 1.6.0, so they show 41 agents and no Randomisers type.
+
 ## Start with one helper
 
 1. Open **Agents** and choose a helper. **Help me choose** asks a few questions and recommends some. **Browse library** has more.
@@ -140,6 +143,12 @@ These also arrive switched off. Each makes a request before the main reply and a
 
 Start with one. Several helpers doing the same job can add cost without improving the result. Deleted bundled helpers can be restored from **Browse library**.
 
+## Pura's randomisers {#randomisers}
+
+From 1.6.1, Pura's randomisers come installed, switched off, like the trackers. They're **Chaos Mode**, **Grounded Complication**, **Genre Randomiser**, **Scene Driving Force**, **Scene Pressure Cocktail**, **Combined Director's Cut**, **Dead Dove Escalation** and **Intimacy & Kink Randomiser**. Each one runs before the reply and rolls a surprise twist into it. Find them under **Randomisers** in **Manage agents** and turn one on with its own switch. There's no need to add them from **Browse library** first.
+
+An existing account gets them once, the next time it loads. One you'd already added from the library isn't added twice, and one you delete stays deleted. A fresh account now starts with 49 agents instead of 41.
+
 ## Bundled maps and trackers
 
 - **Position Tracker** records where people are and what they're doing.
@@ -206,6 +215,8 @@ Under **Connections & defaults → Connection profiles**, choose a repair profil
 - **Run together** starts each helper on the original reply. Different rewrites may need one extra request to combine them.
 - **Run one at a time** passes each result to the next helper in order. It takes longer but avoids that combining request.
 
+From 1.6.1, **Run together** sends at most four Agents and four Companions at once. The rest wait their turn, which keeps large batches from hitting a provider's rate limit. When two or more Agents fail in the same pass, one notice names them all, and a failed request no longer adds a second provider error notice. On a server reply, the changes from the Agents that finished are kept when another one fails.
+
 Manually started after-reply helpers always queue one at a time. Their queue is separate from Companions. **Stop** ends active work and clears waiting runs. If the main reply has finished, it's kept without asking the model to write it again.
 
 A failed after-reply helper is retried once. If it still fails, the completed reply is kept, along with any successful changes that apply. You don't need to regenerate the main reply. [Roleplay](../workspace/roleplay.md#when-an-agent-fails) explains the remaining chat-change cases.
@@ -237,7 +248,7 @@ A Companion's editor has **Skip user messages** beside **Chat messages to read**
 
 Open the **Companion panel** from its floating or top-bar button. **Search companions and notes** filters the view without running anything. **More tools → Companion activity** shows what ran.
 
-From 1.6.0, the panel docks beside the chat on a computer instead of covering it, and the chat narrows to make room. Drag its inner edge to resize it, or focus the divider and use the Left and Right arrow keys. Neconyan remembers the width, and the panel reopens on the card you were reading. Phones keep the panel over the chat. While a Companion writes, its card has its own **Stop this companion** button, so you can stop one without stopping the rest.
+From 1.6.0, the panel docks beside the chat on a computer instead of covering it, and the chat narrows to make room. Drag its inner edge to resize it, or focus the divider and use the Left and Right arrow keys. Neconyan remembers the width, and the panel reopens on the card you were reading. From 1.6.1, that's true after a server reply finishes its Agents too, and opening the panel in a different chat starts at the top. Phones keep the panel over the chat. While a Companion writes, its card has its own **Stop this companion** button, so you can stop one without stopping the rest.
 
 **Connections & defaults → Context & notifications → Companion panel button** chooses between **Floating side button**, the cat at the edge of the screen, and **Top bar button**. From 1.5.6, the floating button waits until an automatic Companion has written its first note, so it doesn't sit over the chat with nothing to show. A manual Companion brings it up straight away, because you run that one from the panel. The **Top bar button** still shows for any Companion in the panel.
 

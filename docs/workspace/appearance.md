@@ -101,6 +101,8 @@ Pages move from the control you pressed. A top-bar shortcut drops its page down 
 
 Use **Reduced Motion** to switch off interface animations and transitions, including these. Supported styles also respect the operating system's reduced-motion preference.
 
+From 1.6.1, with reduced motion on in your device settings, the cat on the **Session expired** page rests instead of backflipping, as it does on **Not found**. With reduced motion on in your device or in Neconyan, the cat at the top of the **In-Chat Agents Glossary** rests too, and the waving cat on the loading screen stops as soon as your settings load. **Home** also leaves out its moving pixel cat, so Safari and the iPhone app don't download it.
+
 ## Long top bar labels {#top-bar-label}
 
 **Settings → Appearance → Top Bar Label** chooses what the top bar shows. From 1.5.6, **Scroll long labels** is on to begin with. A label that doesn't fit slides to show the rest, and a label that fits stays still. Turn it off to keep the dots at the end instead. **Reduced Motion**, in Neconyan or your system, keeps the label still either way. The choice is saved in this browser.
