@@ -29,7 +29,7 @@ Agents do recurring jobs around a reply: add instructions, rewrite prose or keep
     The docked **Companions** panel, each Companion's own stop button, the Memory Shard editor, Plot Compass's numbered directions and the themed Level Up and stats cards come in Neconyan 1.6.0. I've reviewed this guide against [Neconyan 1.6.0](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.0) at commit **f03401f3** on 27 November 2026. They won't appear in 1.5.7.
 
 !!! info "New in 1.6.1"
-    Pura's randomisers coming installed, the **Randomisers** type and the cap of four for **Run together** are new in 1.6.1. I've reviewed this guide against the **1.6.1 staging candidate** at commit **4e8423f9** on 29 November 2026. 1.6.1 isn't published yet, so these won't appear in 1.6.0. The screenshots above are from 1.6.0, so they show 41 agents and no Randomisers type.
+    Pura's randomisers coming installed, the **Randomisers** type and the cap of four for **Run together** are new in 1.6.1. I've reviewed this guide against [Neconyan 1.6.1](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.1) at commit **874001fc** on 29 November 2026. They won't appear in 1.6.0. The screenshots above are from 1.6.0, so they show 41 agents and no Randomisers type.
 
 ## Start with one helper
 

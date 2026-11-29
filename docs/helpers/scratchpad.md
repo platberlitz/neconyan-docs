@@ -32,7 +32,7 @@ Scratchpad is a side conversation for ideas, continuity checks and proposed edit
     The **Sharing**, **Replies** and **Setup** tabs under **Context**, problem checks, `/check` and `/why`, **App diagnostics**, **Neconyan source code**, **Share with the assistant**, **Try first**, **Undo** and **Change history**, **Queue follow-up**, **Talk mode**, **Compare with a second connection** and up to eight lorebooks in General are new in 1.6.0. I've reviewed this guide against [Neconyan 1.6.0](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.0) at commit **f03401f3** on 27 November 2026. They won't appear in 1.5.7.
 
 !!! info "New in 1.6.1"
-    **Show Dictate beside Send** and **Show Talk mode beside Send** are new in 1.6.1, and both buttons are off until you switch them on. I've reviewed this guide against the **1.6.1 staging candidate** at commit **4e8423f9** on 29 November 2026. 1.6.1 isn't published yet, so these won't appear in 1.6.0. The screenshots above are from 1.6.0, so they still show both buttons beside **Send**.
+    **Show Dictate beside Send** and **Show Talk mode beside Send** are new in 1.6.1, and both buttons are off until you switch them on. I've reviewed this guide against [Neconyan 1.6.1](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.1) at commit **874001fc** on 29 November 2026. They won't appear in 1.6.0. The screenshots above are from 1.6.0, so they still show both buttons beside **Send**.
 
 ## Open a discussion
 
