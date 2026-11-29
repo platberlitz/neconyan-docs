@@ -10,7 +10,7 @@ This is the official Neconyan handbook, built with [Material for MkDocs](https:/
 
 ## Version and scope
 
-I reviewed the changed guides against the **Neconyan 1.6.1 staging candidate** (commit [`4e8423f9`](https://github.com/platberlitz/Neconyan/tree/4e8423f9f56773833396181a3e3aea08dba46ed4)) on **29 November 2026**. 1.6.1 isn't published yet; [1.6.0 is the latest published release](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.0).
+I reviewed the changed guides for [Neconyan 1.6.1](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.1) on **29 November 2026**, released at [`874001fc`](https://github.com/platberlitz/Neconyan/tree/874001fc227c2fa71d00fe2e14dd245da67b51c3).
 
 This edition adds:
 
