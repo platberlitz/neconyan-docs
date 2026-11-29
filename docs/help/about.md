@@ -32,7 +32,7 @@ The practical guides focus on common tasks and link to longer references when yo
 
 I retook every workspace screenshot on a computer and a phone viewport on 27 November 2026 from the 1.6.0 release branch, whose app code matched [Neconyan at 73555b9c](https://github.com/platberlitz/Neconyan/tree/73555b9c888a11d32519b179e56c860b89ec6cff) apart from a later Conversation save fix that doesn't change how these screens look. I used the default Calico Dark colours, opaque panels and demonstration chats, notes and posts with the bundled assistants. The Proofreader example runs the real edit-history workflow with a fixed sample response from a local test service, not a live model conversation.
 
-I kept these screenshots for 1.6.1. The Agents and Scratchpad ones still show the 1.6.0 defaults: 41 agents without a Randomisers type, and the Dictate and Talk mode buttons beside Send.
+I kept the rest for 1.6.1 and retook the Agents and Scratchpad ones the same way on 29 November 2026, from staging at [5e5b1ce4](https://github.com/platberlitz/Neconyan/tree/5e5b1ce4e8d9aafaae9c4d20c216394e830a9373), whose app code matches 1.6.1. They show the 1.6.1 defaults: 49 agents with a Randomisers type, and no Dictate or Talk mode buttons beside Send.
 
 Miso, Taro and Nori use Neconyan's existing assistant artwork, with male, female and neutral variants. Their handbook dialogue is written guidance, not a live model conversation. Gender preferences stay in the browser when storage is available.
 
