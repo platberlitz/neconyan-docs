@@ -54,7 +54,7 @@ my-neconyan-extension/
 
 The README should explain installation, supported Neconyan versions, where the controls appear, what data is stored, any external requests and how to disable the extension. Include dependencies and costs when relevant. Set the manifest's author, version and home page to your own project.
 
-Users can install a Git repository through the app's extension installation controls, if server settings and account permissions allow it. Personal installations live in the account's extensions directory. Installing for everyone uses the global extension location and requires administrator permission.
+Users can install a Git repository through the app's extension installation controls, if server settings and account permissions allow it. Personal installations live in the account's extensions directory. An administrator can choose **Install for all users**, which uses the global extension location. From 1.6.2, that works again for a Git address, and a failed install says why, such as a wrong address or branch name, or a repository with no manifest.json at its root.
 
 An extracted local starter isn't automatically a Git-managed installation. To distribute updates, publish a proper repository with the manifest at its root and test installation from that repository URL.
 

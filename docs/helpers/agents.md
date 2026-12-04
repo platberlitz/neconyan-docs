@@ -19,7 +19,7 @@ Agents do recurring jobs around a reply: add instructions, rewrite prose or keep
 
     <figure class="screenshot screenshot--phone" markdown>
     [![Agents on a phone, with the library, helper suggestions and search](../assets/images/screenshots/phone-agents.webp)](../assets/images/screenshots/phone-agents.webp)
-    <figcaption>Browse library adds helpers. Help me choose recommends some for your chat.</figcaption>
+    <figcaption>The 1.6.1 Agents page. Browse library adds helpers; from 1.6.2 it's the Library tab.</figcaption>
     </figure>
 
 !!! info "New in 1.5.6"
@@ -31,23 +31,26 @@ Agents do recurring jobs around a reply: add instructions, rewrite prose or keep
 !!! info "New in 1.6.1"
     Pura's randomisers coming installed, the **Randomisers** type and the cap of four for **Run together** are new in 1.6.1. I've reviewed this guide against [Neconyan 1.6.1](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.1) at commit **874001fc** on 29 November 2026. They won't appear in 1.6.0. I retook the screenshots above on 29 November 2026, so they show 49 agents, with **Randomisers** in the desktop type list.
 
+!!! info "New in 1.6.2"
+    The Agents page now opens on three tabs, **My agents**, **Library** and **Connections & defaults**, and a new account starts with a smaller set of helpers. I've reviewed this guide against the **1.6.2 staging candidate** at commit **90c669f4** on 4 December 2026. 1.6.2 isn't published yet, so these won't appear in 1.6.1, where the tabs are **Manage agents** and **Connections & defaults** and **Browse library** is a button. The screenshots above still show that 1.6.1 layout.
+
 ## Start with one helper
 
-1. Open **Agents** and choose a helper. **Help me choose** asks a few questions and recommends some. **Browse library** has more.
+1. Open **Agents** and choose a helper under **My agents**. The **Library** tab has more, and its **Help me choose** asks a few questions and recommends some.
 2. Open **Quick settings**. Check its connection, when it runs and how much it can write. **Edit** opens every control.
 3. Turn on both **Agents On/Off** and the helper's own switch.
 4. Try one short turn and read the result.
 
 **Help me choose** makes no model request and changes nothing until you approve its picks. **Undo** switches those picks off. Anything added from the library stays installed.
 
-Use **Manage agents** to filter by type, timing or enabled state. **Connections & defaults** holds shared settings. **More actions** on a card includes Export and Delete.
+Under **My agents**, the **All agents**, **Switched on** and **Pinned** tabs and the **Types** row filter the list. From 1.6.2, the **Types** row only shows types you have. **Connections & defaults** holds the shared settings, in sections that open when you press their headings. **More actions** on a card includes Export and Delete.
 
-The page remembers your selected view and folded categories, so reopening Agents doesn't reset the list you were using.
+The page remembers your selected tab and folded categories, so reopening Agents doesn't reset the list you were using.
 
 **Save changes** applies Quick settings. **Open full editor** saves them before opening the complete editor. When you edit several selected Agents at once, fields you don't touch stay as they were.
 
 ??? info "Updating bundled Agents"
-    The version beside a saved Agent describes that copy. **Browse library** shows the available template version. **Agent updates ready → Update all** lists the outdated copies. Before replacing them, it warns about prompts you've edited. Connection overrides stay, and so do your Companion, context, enabled, pin and order choices. **Dismiss** hides the banner until a newer update. The individual **Update** buttons remain.
+    The version beside a saved Agent describes that copy. The **Library** tab shows the available template version. **Agent updates ready → Update all** lists the outdated copies. Before replacing them, it warns about prompts you've edited. Connection overrides stay, and so do your Companion, context, enabled, pin and order choices. **Dismiss** hides the banner until a newer update. The individual **Update** buttons remain.
 
 ## Bundled reply rewriters
 
@@ -71,7 +74,7 @@ These arrive switched off. Each enabled rewriter can add a model request after t
 
 They change the new reply, not earlier messages or the saved card. **Recent messages to read** gives a helper earlier context. Zero shares only the reply being processed. A model can still get the edit wrong, so read it before continuing.
 
-To let a rewriter read only the characters' replies, tick **Skip user messages in recent messages** in its editor. In **Quick settings** it's **Skip user messages**, beside **Recent messages to read**. With 10 messages, the helper then reads the last ten replies. It's off to begin with and saved for each Agent. The reply being processed, the card, persona and lore are unchanged.
+To let a rewriter read only the characters' replies, tick **Skip user messages** in its editor. In **Quick settings** it's **Skip user messages**, beside **Recent messages to read**. With 10 messages, the helper then reads the last ten replies. It's off to begin with and saved for each Agent. The reply being processed, the card, persona and lore are unchanged.
 
 Continuity Corrector starts with twelve recent messages and can use active lore, notes, trackers and prepared Mewmory facts. When Continuity Companion is also on, they share checks and completed fixes. Knowledge Guard reads saved Secrets Tracker values without rerunning it.
 
@@ -84,7 +87,9 @@ Continuity Corrector starts with twelve recent messages and can use active lore,
 
 **Translator** rewrites each new reply into the language you choose.
 
-1. Switch it on in **Manage agents**.
+From 1.6.2, a new account doesn't come with Translator. Add it from the **Library** tab first.
+
+1. Switch it on under **My agents**.
 2. Make sure **Agents On** is set.
 3. Fill in **Translate into** in its **Quick settings** or the full editor.
 
@@ -107,11 +112,11 @@ From 1.6.0, you can edit a Memory Shard note by hand. Editing opens it section b
 
 ## See Proofreader's changes
 
-Find **Proofreader** in **Manage agents**, check its **Quick settings**, then switch it on with **Agents On**. It runs after a reply. **Apply to reply** on its card lets you try it on an existing reply first.
+Find **Proofreader** under **My agents**, check its **Quick settings**, then switch it on with **Agents On**. It runs after a reply. **Apply to reply** on its card lets you try it on an existing reply first.
 
 From 1.5.6, an enabled Proofreader also checks the message an impersonation writes for you, including Guided Impersonate. The corrected draft goes into the message box, and nothing in the chat changes.
 
-Open **Agent changes** on the edited message to compare the removed and added text. **Undo** restores the previous text. **Redo** reapplies the edit. I'd read the comparison before continuing the scene.
+Open **View agent changes** on the edited message to compare the removed and added text. From 1.6.2, on a reply written on the server, that button appears as soon as the after-reply Agents finish, instead of after Companions, translation and the save. **Undo** and **Redo** arrive once the reply is saved. **Undo** restores the previous text. **Redo** reapplies the edit. I'd read the comparison before continuing the scene.
 
 === "Computer"
 
@@ -141,13 +146,15 @@ These also arrive switched off. Each makes a request before the main reply and a
 | **Beat Planner** | Plan the next story beat |
 | **Pace Setter** | Suggest length and where to stop |
 
-Start with one. Several helpers doing the same job can add cost without improving the result. Deleted bundled helpers can be restored from **Browse library**.
+Start with one. Several helpers doing the same job can add cost without improving the result. Deleted bundled helpers can be restored from the **Library** tab.
 
 ## Pura's randomisers {#randomisers}
 
-From 1.6.1, Pura's randomisers come installed, switched off, like the trackers. They're **Chaos Mode**, **Grounded Complication**, **Genre Randomiser**, **Scene Driving Force**, **Scene Pressure Cocktail**, **Combined Director's Cut**, **Dead Dove Escalation** and **Intimacy & Kink Randomiser**. Each one runs before the reply and rolls a surprise twist into it. Find them under **Randomisers** in **Manage agents** and turn one on with its own switch. There's no need to add them from **Browse library** first.
+From 1.6.1, Pura's randomisers come installed, switched off, like the trackers. They're **Chaos Mode**, **Grounded Complication**, **Genre Randomiser**, **Scene Driving Force**, **Scene Pressure Cocktail**, **Combined Director's Cut**, **Dead Dove Escalation** and **Intimacy & Kink Randomiser**. Each one runs before the reply and rolls a surprise twist into it. Find them under **Randomisers** in the **Types** row and turn one on with its own switch.
 
-An existing account gets them once, the next time it loads. One you'd already added from the library isn't added twice, and one you delete stays deleted. A fresh account now starts with 49 agents instead of 41.
+From 1.6.2, a new account comes with only **Grounded Complication** from this list, switched off like the rest of the starter set. The other seven are in the **Library** tab, on their own or together in the **Pura's Randomisers Only** kit, which takes its agents from Director Preset v16. An account you already had keeps every randomiser 1.6.1 installed. One you delete stays deleted.
+
+A fresh account starts with seven switched-off helpers: Plot Compass, Position Tracker, Proofreader, Beat Planner, Scene Tracker, Status Tracker and Grounded Complication. Memory Shard is on as well, so the list shows eight cards instead of the 49 a new account had in 1.6.1. Everything else stays in the **Library** tab.
 
 ## Bundled maps and trackers
 
@@ -156,7 +163,7 @@ An existing account gets them once, the next time it loads. One you'd already ad
 - **Vitals** tracks estimated health, hunger, thirst, energy and morale. Its latest card feeds the next reply by default. Turn off **Feed recent notes into future generations** to keep it display-only.
 - **Parallel Off-Screen (Extended)** writes short scenes about absent characters. Choose it or the shorter version, not both.
 - **Chatroom** gives the scene a reacting audience. **Send reply** asks that audience to answer without adding your line to the main chat. Poll choices fill its reply box but don't send themselves.
-- **Clothing Tracker**, new in 1.5.6, keeps track of what your persona and everyone still in the scene is wearing. It comes installed but switched off, next to Position Tracker. After each reply it shows a **Scene wardrobe** card with one tag per garment, carries unchanged outfits forward and drops anyone who has left. Its notes aren't fed into the story by default. If you delete it, add it again from **Browse library**.
+- **Clothing Tracker**, new in 1.5.6, keeps track of what your persona and everyone still in the scene is wearing. It comes installed but switched off, next to Position Tracker. After each reply it shows a **Scene wardrobe** card with one tag per garment, carries unchanged outfits forward and drops anyone who has left. Its notes aren't fed into the story by default. If you delete it, add it again from the **Library** tab.
 
 From 1.6.0, **Level Up Companion** and **User-based Stats Generator** use your **Regex Agent Themes**. On a turn where nothing changes they answer with one short line instead of a whole sheet, which costs far fewer tokens, and your last stat sheet stays on screen.
 
@@ -204,7 +211,7 @@ A smaller model may be enough for a simple tracker. Judge its result rather than
 
 ## Repair a tracker
 
-Press **Fix trackers** beside **Agents On/Off**. Agents and the affected tracker must be enabled. Simple repairs need no model. Others can make a paid request. An invalid result is rejected and the previous text stays.
+Press **More tools → Fix trackers**. From 1.6.2, that is where it lives; in 1.6.1 it sat beside **Agents On/Off**, where it now only appears while a repair runs or the last reply has a broken tracker. Agents and the affected tracker must be enabled. Simple repairs need no model. Others can make a paid request. An invalid result is rejected and the previous text stays.
 
 Under **Connections & defaults → Connection profiles**, choose a repair profile and ordered fallbacks if needed. **Fix trackers time limit (seconds)** starts at 180 per connection. Zero removes the limit. Check the reported error if every connection fails.
 
@@ -223,7 +230,7 @@ A failed after-reply helper is retried once. If it still fails, the completed re
 
 ## Batch Companions and share notes
 
-Select two or more Companions in **Manage agents → Batch & connect**. **Batch in one request** groups compatible connections, models and context settings. Incompatible helpers still run separately.
+Select two or more Companions in **My agents**, then press **Batch & connect**. **Batch in one request** groups compatible connections, models and context settings. Incompatible helpers still run separately.
 
 Sharing latest notes is different from waiting: it reads completed notes that are already available. Use a dependency when one helper needs a fresh result from another. Check each Companion's connections in **Quick settings**, save, then try a turn before building a long chain. From 1.5.6, choosing a Companion under **Runs after** there takes effect on the next reply in the same chat. Removing the last link stops the waiting again.
 
@@ -233,7 +240,7 @@ Sharing latest notes is different from waiting: it reads completed notes that ar
 
 After-reply Agents can also rewrite or add to new Companion notes. From 1.5.6, you can set that up for several at once:
 
-1. Open **Manage agents**, press **Select** and tick the after-reply Agents.
+1. Open **My agents**, press **Select** and tick the after-reply Agents.
 2. Choose **More changes → On Companions**.
 3. Pick **Chosen companions** and tick the Companions whose notes they should process, or **All companions** to include Companions you add later. **Keep each agent’s choices** switches processing on and leaves each Agent's saved list alone.
 4. Press **Save changes**.
@@ -248,9 +255,9 @@ A Companion's editor has **Skip user messages** beside **Chat messages to read**
 
 Open the **Companion panel** from its floating or top-bar button. **Search companions and notes** filters the view without running anything. **More tools → Companion activity** shows what ran.
 
-From 1.6.0, the panel docks beside the chat on a computer instead of covering it, and the chat narrows to make room. Drag its inner edge to resize it, or focus the divider and use the Left and Right arrow keys. Neconyan remembers the width, and the panel reopens on the card you were reading. From 1.6.1, that's true after a server reply finishes its Agents too, and opening the panel in a different chat starts at the top. Phones keep the panel over the chat. While a Companion writes, its card has its own **Stop this companion** button, so you can stop one without stopping the rest.
+From 1.6.0, the panel docks beside the chat on a computer instead of covering it, and the chat narrows to make room. Drag its inner edge to resize it, or focus the divider and use the Left and Right arrow keys. Neconyan remembers the width, and the panel reopens on the card you were reading. From 1.6.1, that's true after a server reply finishes its Agents too, and opening the panel in a different chat starts at the top. Phones keep the panel over the chat. From 1.6.2, the panel keeps both its tabs, **Companions** and **Active agents**, in view when you switch between them, and each row under **Active agents** has its own switch. While a Companion writes, its card has its own **Stop this companion** button, so you can stop one without stopping the rest.
 
-**Connections & defaults → Context & notifications → Companion panel button** chooses between **Floating side button**, the cat at the edge of the screen, and **Top bar button**. From 1.5.6, the floating button waits until an automatic Companion has written its first note, so it doesn't sit over the chat with nothing to show. A manual Companion brings it up straight away, because you run that one from the panel. The **Top bar button** still shows for any Companion in the panel.
+Under **Connections & defaults**, open **Context & notifications**. **Companion panel button** chooses between **Floating side button**, the cat at the edge of the screen, and **Top bar button**. From 1.5.6, the floating button waits until an automatic Companion has written its first note, so it doesn't sit over the chat with nothing to show. A manual Companion brings it up straight away, because you run that one from the panel. The **Top bar button** still shows for any Companion in the panel.
 
 That's why a new account, which has Memory Shard on, has no floating button until Memory Shard writes its first summary. If you want the panel sooner, choose **Top bar button**.
 
@@ -260,7 +267,7 @@ Completed notes appear as each helper finishes. **Live reply** marks a preview. 
 
 In a popped-out Companion window, tap its header to fold or unfold the note. Dragging the header moves the window instead.
 
-**Keep in history** controls future context. **Where kept notes go** chooses the newest reply, each note's own reply or one labelled block. Hiding a note on screen doesn't necessarily remove it from future prompts.
+**Keep in chat** controls future context. From 1.6.2 it replaces the switch called **Keep in history** in 1.6.1. **Where kept notes go** chooses the newest reply, each note's own reply or one labelled block. Hiding a note on screen doesn't necessarily remove it from future prompts.
 
 **Insert the block at depth** places that one labelled block a set number of messages from the newest reply. Setting a depth switches kept notes to **One labelled block**. Leaving it blank uses the agent's Position and Depth fields.
 

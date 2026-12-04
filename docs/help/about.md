@@ -10,19 +10,19 @@ This is the official Neconyan handbook, built with [Material for MkDocs](https:/
 
 ## Version and scope
 
-I reviewed the changed guides for [Neconyan 1.6.1](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.1) on **29 November 2026**, released at [`874001fc`](https://github.com/platberlitz/Neconyan/tree/874001fc227c2fa71d00fe2e14dd245da67b51c3).
+I reviewed the changed guides against the **Neconyan 1.6.2 staging candidate** (commit [`90c669f4`](https://github.com/platberlitz/Neconyan/tree/90c669f49ccd1eb4c95032f97af240b4679d0dc2)) on **4 December 2026**. 1.6.2 isn't published yet; [1.6.1 is the latest published release](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.1).
 
 This edition adds:
 
-- [the allowed host list](troubleshooting.md#host-not-allowed), its one-time switch for older setups and pasted addresses, plus the new look for Neconyan's **Forbidden**, **Not found** and **Connection not secure** pages
-- Pura's [randomisers](../helpers/agents.md#randomisers) coming installed in Agents, and the [cap of four](../helpers/agents.md#order-and-dependencies) for Agents and Companions running together
-- Scratchpad's [Dictate and Talk mode](../helpers/scratchpad.md#dictation) buttons, which are off until you switch them on
-- notices that say why [a chat can't be saved](troubleshooting.md#chat-not-saved) or [the AI provider can't be reached](troubleshooting.md#the-page-opens-but-the-model-wont-reply), and every error and warning notice in the [browser console](troubleshooting.md#collect-a-useful-report)
-- automatic [chat naming](../workspace/roleplay.md#chat-and-writing-settings) trying again quietly when the request doesn't get through
-- replies that keep going in the background on [Android](../start/android.md#while-its-running) and [iPhone](../start/phone.md#use-the-standalone-iphone-app), and behind a [reverse proxy](../start/phone.md#away-from-home)
-- smaller fixes for [group DM memory](../workspace/conversation.md#pictures-and-memory), [missing lorebook links](../workspace/lorebooks.md#lorebook-health), [restoring Mewmory](backups.md#restore-deliberately) with a complete account and [reduced motion](../workspace/appearance.md#visual-toggles)
+- the Agents page's [three tabs and lighter starter set](../helpers/agents.md), with a **Library** tab in place of **Browse library**
+- separate [display and character names](../workspace/characters.md) on a character card
+- Catelier's [reference lorebooks and web search](../helpers/catelier.md), and its recovery copy downloads
+- [sound effects](../workspace/appearance.md#change-dialogue-colours) in Dialogue Colors, with the switch that turns them off
+- the [data folder claim](troubleshooting.md#data-root-owned) being released when the server stops
+- **Install for all users** for [extensions from a Git address](../extensions/testing.md#package-a-git-repository)
+- smaller fixes for [swipes on phones](../workspace/roleplay.md), [Pawthfinder on saved connections](../helpers/tools.md#lore-and-saved-work), [chat saves in the background](../start/android.md#while-its-running) and [Scratchpad's Review](../helpers/scratchpad.md#review-a-proposed-change)
 
-The affected guides mark what needs 1.6.1. The 1.6.0 edition covered who heard what in group chats and Mewmory following the scene, Conversation members and lore, Scratchpad's checks, Try first, Undo and Talk mode, the docked Companions panel, Dice Roller auto rolls, character folder tabs, lorebook Health, macro warnings, Custom reasoning levels, Server Memory, What's new and Turkish. Notes for earlier versions still describe those releases.
+The affected guides mark what needs 1.6.2. The 1.6.1 edition covered the allowed host list, Pura's randomisers coming installed in Agents, Scratchpad's voice buttons being off until you switch them on, the cap of four for Agents running together, notices that say what went wrong and phone apps keeping replies going in the background. The 1.6.0 edition covered who heard what in group chats and Mewmory following the scene, Conversation members and lore, Scratchpad's checks, Try first, Undo and Talk mode, the docked Companions panel, Dice Roller auto rolls, character folder tabs, lorebook Health, macro warnings, Custom reasoning levels, Server Memory, What's new and Turkish. Notes for earlier versions still describe those releases.
 
 The macro catalogue keeps its reviewed 7 October snapshot. The group scene macros new in 1.6.0, such as `{{groupPresent}}`, are described in the [Roleplay guide](../workspace/roleplay.md#who-heard-what) instead. The Scene Note starter and extension styling guide now carry the accent button guidance. The other extension examples are unchanged from their reviewed 7 October snapshots. The macro guides explain which replies are still built on the server and which macros those refuse. The newer Agent-only placeholders are documented separately and don't change the registered macro count.
 
@@ -33,6 +33,8 @@ The practical guides focus on common tasks and link to longer references when yo
 I retook every workspace screenshot on a computer and a phone viewport on 27 November 2026 from the 1.6.0 release branch, whose app code matched [Neconyan at 73555b9c](https://github.com/platberlitz/Neconyan/tree/73555b9c888a11d32519b179e56c860b89ec6cff) apart from a later Conversation save fix that doesn't change how these screens look. I used the default Calico Dark colours, opaque panels and demonstration chats, notes and posts with the bundled assistants. The Proofreader example runs the real edit-history workflow with a fixed sample response from a local test service, not a live model conversation.
 
 I kept the rest for 1.6.1 and retook the Agents and Scratchpad ones the same way on 29 November 2026, from staging at [5e5b1ce4](https://github.com/platberlitz/Neconyan/tree/5e5b1ce4e8d9aafaae9c4d20c216394e830a9373), whose app code matches 1.6.1. They show the 1.6.1 defaults: 49 agents with a Randomisers type, and no Dictate or Talk mode buttons beside Send.
+
+I kept every screenshot for 1.6.2. The Agents images show the 1.6.1 layout, with **Manage agents** and **Browse library** in place of the 1.6.2 tabs, and the Catelier image predates its **Reference context** row.
 
 Miso, Taro and Nori use Neconyan's existing assistant artwork, with male, female and neutral variants. Their handbook dialogue is written guidance, not a live model conversation. Gender preferences stay in the browser when storage is available.
 

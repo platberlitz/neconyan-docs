@@ -54,7 +54,7 @@ The builder refuses a button that doesn't fit the selected set. A set with **Put
 
 ### Dice Roller
 
-**Dice Roller** is a Companion. Every account has it installed but switched off. Turn it on under **Agents → Companions**, then open the **Companion panel** to find the dice. Choose **Notes under replies** in its editor if you'd rather have the dice card under the newest message. The roll happens in your browser and makes no model request.
+**Dice Roller** is a Companion. It's installed but switched off, though from 1.6.2 a new account has to add it from the **Library** tab in Agents first. Turn it on under **Agents**, then open the **Companion panel** to find the dice. Choose **Notes under replies** in its editor if you'd rather have the dice card under the newest message. The roll happens in your browser and makes no model request.
 
 1. Type what you're attempting.
 2. Pick a **Die** from d4 to d100, and up to four **Dice**.
@@ -76,6 +76,8 @@ With **Auto send** on, a choice from **CYOA Choices with Skill Checks** or **Doo
 **Pawthfinder** chooses relevant lore with a separate decision model. In its settings, choose a **Jev / decision model preset**, then connect its endpoint or a saved profile. Jev scores which entries to retrieve. Summary writing still uses your chat model. **Decision protocol** must match the provider's decision endpoint or chat-completion service.
 
 From 1.5.6, the presets include Nano-GPT's decision models, such as Jev, Kev, d3 and SubQ. A Nano-GPT preset fills in its address and model. Save your Nano-GPT key under **API key for this endpoint**. It needs Nano-GPT API access and credits.
+
+From 1.6.2, on a saved connection Pawthfinder sizes its lorebook search from that connection's own preset, so longer chats and lorebooks no longer stop with 'The Pathfinder request exceeds its saved connection context limit.' The **Enable Pawthfinder** switch under **Agents → Connections & defaults** also switches the Pawthfinder agent on or off for the current chat.
 
 If you want Pawthfinder to choose the lore by itself, enable **Disable World Info keyword activation**. Otherwise ordinary keyword matches can add entries too. Start with the preset's threshold and change one setting at a time.
 

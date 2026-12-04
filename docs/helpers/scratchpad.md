@@ -34,6 +34,9 @@ Scratchpad is a side conversation for ideas, continuity checks and proposed edit
 !!! info "New in 1.6.1"
     **Show Dictate beside Send** and **Show Talk mode beside Send** are new in 1.6.1, and both buttons are off until you switch them on. I've reviewed this guide against [Neconyan 1.6.1](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.1) at commit **874001fc** on 29 November 2026. They won't appear in 1.6.0. I retook the screenshots above on 29 November 2026 with both buttons off, so neither appears beside **Send**.
 
+!!! info "New in 1.6.2"
+    **Review** checks only the lorebook keywords you added or changed, keeps regex keywords that contain commas whole, and stays open if a keyword is too long. Scratchpad's interface is translated in all 17 languages, and dates in **Change history** follow your browser's format. I've reviewed this guide against the **1.6.2 staging candidate** at commit **90c669f4** on 4 December 2026. 1.6.2 isn't published yet, so these won't appear in 1.6.1.
+
 ## Open a discussion
 
 1. Open **Scratchpad** from the workspace or chat tools, or **Ask Scratchpad** from a notebook note.
@@ -271,6 +274,8 @@ A change is refused if its target was edited after the proposal was made. Review
 When one reply holds two or more open cards that edit something existing, **Review all N changes** appears under them. It lists every change with a tick box, its comparison and **Edit the proposed text**. Untick what you don't want and press **Save ticked changes**. Each change is checked again before it's written. One that no longer fits is skipped: its card stays open and a list says why. Picture cards, notebook changes and cards that create something new keep their own **Review** button.
 
 You can adjust supported non-notebook proposals before saving. Notebook changes save the exact reviewed proposal, so ask for a revision if needed. If the original changed meanwhile, reopen or regenerate the proposal rather than overwriting newer work.
+
+From 1.6.2, when a proposed lorebook change includes keys, Review checks only the keys you added or changed, leaves a regex key that contains commas whole, and stays open with your edits if a key is longer than 500 characters.
 
 Message edits apply to the chat they came from, so return to it to review them. Roleplay can rewrite, add, hide, unhide or delete messages. From 1.6.0, Conversation can rewrite, add or delete messages in the open branch, but never hides them, and it waits while a Conversation reply is being written. **Use as draft in the chat box** fills the composer without sending.
 

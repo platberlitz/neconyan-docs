@@ -40,6 +40,8 @@ The model can also receive the character card, persona, preset, lore, Author's N
 | Give a direction for a replacement | Type it, then **Guided Regenerate** |
 | Keep the original alongside a guided alternative | **Guided Swipe** |
 
+From 1.6.2, only a swipe across the messages switches replies. Sliding a finger along the bottom chat bar or the buttons beside the message box scrolls that bar instead.
+
 Choosing a saved swipe doesn't make another model request. Click the swipe counter on a computer, or hold it on a phone, to compare versions. Choose **Show swipe** to use one. Earlier replies can be read, copied or branched into a new chat from this view.
 
 From 1.5.7, **Guided Swipe** and **Guided Impersonate** are beside **Switch chat** in Simple Mode when enabled in Guided Generations. Type a direction before pressing either one. Swipe makes an alternative, keeps the original reply and leaves your direction in the composer. Impersonate drafts a reply as your persona in the composer without sending it. Both ask your model for a reply.

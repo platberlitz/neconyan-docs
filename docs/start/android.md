@@ -31,6 +31,8 @@ Neconyan shows an ongoing notification with controls to return to the app or sto
 
 From 1.6.1, replies and Agents keep going while the app is in the background, and Neconyan picks up a stalled reply as soon as you come back to it. The app no longer reloads your workspace, and loses a reply that's under way, after one missed check of its local server. It now waits for three missed checks in a row.
 
+From 1.6.2, a chat save interrupted while the app is in the background waits until you return instead of failing. Closing and reopening a chat after a save error loads it again instead of leaving it blank. The same applies on iPhone.
+
 Work the server has accepted can continue after the interface closes, but Android can still stop the whole app. If a provider request was interrupted and you don't know how it ended, don't assume repeating it is free. Check the task's status and your provider before retrying anything costly.
 
 !!! taro "Taro"

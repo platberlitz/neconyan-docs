@@ -24,7 +24,9 @@ A practical starting set is:
 
 Put each instruction where it belongs. Repeating it across fields uses up context space, the room a model has for text. It also makes it easy to change one copy later and miss another.
 
-The editor uses **Basics**, **Definition**, **Greetings** and **Advanced** tabs. Creator's Notes are on Basics, and the favourite star sits beside the name. The token counts beside the fields show how much text those fields contain. They aren't the size of the complete model request.
+The editor uses **Basics**, **Definition**, **Greetings** and **Advanced** tabs. Creator's Notes are on Basics, and the favourite star sits beside the name.
+
+From 1.6.2, **Basics** has two name fields. **Display name** is the name in Characters, Home, Chats Archive, pickers and group member lists. **Character name ({{char}})** is the name used in chats, prompts, greetings and group speakers, and by Conversation, Agents, Catelier and Mewmory. Leave it blank to use the display name. Renaming the display name leaves existing chat messages under the character name they were written with. Catelier has both fields under **Identity**, and Chub and JanitorAI imports fill them from the listing name and the card's own name. The token counts beside the fields show how much text those fields contain. They aren't the size of the complete model request.
 
 ## What each card field does {#card-fields}
 
@@ -83,7 +85,7 @@ A warning sign appears when the total is more than half the connection's context
 
 Choose **Always active**, **Manual switch**, **Keyword trigger** or **Scene AI director**. Check the placement too: character description, system prompt, after chat history or a chosen depth. System and after-history placements follow the **Prefer character prompt** settings.
 
-**Extract from card** finds supported traits without a model request and adds them switched off. **Generate Purrks** asks a model, so it can cost credits. The import setting **Create switchable Purrks on import** also starts extracted traits off. Existing Orb fragments are converted regardless of that switch.
+**Extract from card** finds supported traits without a model request and adds them switched off. **Generate Purrks with AI** asks a model, so it can cost credits. From 1.6.2, the Purrks fields in the character editor save as you type, like the rest of the editor. The import setting **Create switchable Purrks on import** also starts extracted traits off. Existing Orb fragments are converted regardless of that switch.
 
 To remove several at once:
 

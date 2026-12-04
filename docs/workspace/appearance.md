@@ -145,6 +145,8 @@ Per-card settings aren't saved into an exported character file automatically. Us
 
 While a server-run reply, such as a Deep Swipe replacement, is still being written, its live preview receives dialogue colours as the text arrives. That display pass doesn't save the unfinished message or its speaker overrides.
 
+From 1.6.2, Dialogue Colors asks the model to mark sound effects such as `BOOM`, and shows them bold, tinted with your accent and with a short pop when the reply arrives. A regex rule named `[Dialogue Colors] Sound Effects` styles them, and `[Dialogue Colors] Trim Sound Effect Tags (Prompt)` removes the tags from the chat history sent back to the model. Both are added once per account, so deleting or switching one off on the Regex page lasts. The **Sound effects** switch in the Dialogue Colors **Appearance** settings turns the whole feature off and on; switching it back on restores the two rules. The styling does nothing with **Use the colorize profile**, or with Local (DOM-only) unless **Ask for hidden speaker color blocks** is on.
+
 If your preset uses `{{dialoguecolors}}`, the page resolves its current colour instructions before sending the reply. A server-run reply keeps that value when you close the tab, and through retries. LLM colouring still depends on the model following those instructions. Local (DOM-only) colours the displayed text instead.
 
 ## Tracker themes
