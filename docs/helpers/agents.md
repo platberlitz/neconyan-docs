@@ -32,7 +32,7 @@ Agents do recurring jobs around a reply: add instructions, rewrite prose or keep
     Pura's randomisers coming installed, the **Randomisers** type and the cap of four for **Run together** are new in 1.6.1. I've reviewed this guide against [Neconyan 1.6.1](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.1) at commit **874001fc** on 29 November 2026. They won't appear in 1.6.0. I retook the screenshots above on 29 November 2026, so they show 49 agents, with **Randomisers** in the desktop type list.
 
 !!! info "New in 1.6.2"
-    The Agents page now opens on three tabs, **My agents**, **Library** and **Connections & defaults**, and a new account starts with a smaller set of helpers. I've reviewed this guide against the **1.6.2 staging candidate** at commit **90c669f4** on 4 December 2026. 1.6.2 isn't published yet, so these won't appear in 1.6.1, where the tabs are **Manage agents** and **Connections & defaults** and **Browse library** is a button. The screenshots above still show that 1.6.1 layout.
+    The Agents page now opens on three tabs, **My agents**, **Library** and **Connections & defaults**, and a new account starts with a smaller set of helpers. I've reviewed this guide against [Neconyan 1.6.2](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.2) at commit **add3940d** on 4 December 2026. They won't appear in 1.6.1, where the tabs are **Manage agents** and **Connections & defaults** and **Browse library** is a button. The screenshots above still show that 1.6.1 layout.
 
 ## Start with one helper
 

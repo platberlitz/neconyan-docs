@@ -9,7 +9,7 @@ quote: "Start with someone interesting. We can fill in their entire childhood la
 Catelier is where you build character cards. Write one yourself, ask a model to help or revise a card you already have. Your work stays in a private draft until you save it to the library.
 
 !!! info "New in 1.6.2"
-    Catelier can read lorebooks as read-only **Reference context**, search the web and **Attach existing** lorebooks from a searchable list. I've reviewed this guide against the **1.6.2 staging candidate** at commit **90c669f4** on 4 December 2026. 1.6.2 isn't published yet, so these won't appear in 1.6.1.
+    Catelier can read lorebooks as read-only **Reference context**, search the web and **Attach existing** lorebooks from a searchable list. I've reviewed this guide against [Neconyan 1.6.2](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.2) at commit **add3940d** on 4 December 2026. They won't appear in 1.6.1.
 
 ## Make your first draft
 
