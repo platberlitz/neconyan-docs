@@ -11,15 +11,15 @@ Agents do recurring jobs around a reply: add instructions, rewrite prose or keep
 === "Computer"
 
     <figure class="screenshot" markdown>
-    [![Agents on desktop, with type filters and tracker controls](../assets/images/screenshots/desktop-agents.webp)](../assets/images/screenshots/desktop-agents.webp)
+    [![Agents on desktop, showing the three tabs, eight starter agents and type filters](../assets/images/screenshots/desktop-agents.webp)](../assets/images/screenshots/desktop-agents.webp)
     <figcaption>Start with one helper and check its Quick settings.</figcaption>
     </figure>
 
 === "Phone"
 
     <figure class="screenshot screenshot--phone" markdown>
-    [![Agents on a phone, with the library, helper suggestions and search](../assets/images/screenshots/phone-agents.webp)](../assets/images/screenshots/phone-agents.webp)
-    <figcaption>The 1.6.1 Agents page. Browse library adds helpers; from 1.6.2 it's the Library tab.</figcaption>
+    [![Agents on a phone, showing the three tabs, search bar and starter helpers](../assets/images/screenshots/phone-agents.webp)](../assets/images/screenshots/phone-agents.webp)
+    <figcaption>Open the Library tab to add more helpers, or tap a starter card for Quick settings.</figcaption>
     </figure>
 
 !!! info "New in 1.5.6"
@@ -29,10 +29,10 @@ Agents do recurring jobs around a reply: add instructions, rewrite prose or keep
     The docked **Companions** panel, each Companion's own stop button, the Memory Shard editor, Plot Compass's numbered directions and the themed Level Up and stats cards come in Neconyan 1.6.0. I've reviewed this guide against [Neconyan 1.6.0](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.0) at commit **f03401f3** on 27 November 2026. They won't appear in 1.5.7.
 
 !!! info "New in 1.6.1"
-    Pura's randomisers coming installed, the **Randomisers** type and the cap of four for **Run together** are new in 1.6.1. I've reviewed this guide against [Neconyan 1.6.1](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.1) at commit **874001fc** on 29 November 2026. They won't appear in 1.6.0. I retook the screenshots above on 29 November 2026, so they show 49 agents, with **Randomisers** in the desktop type list.
+    Pura's randomisers coming installed, the **Randomisers** type and the cap of four for **Run together** are new in 1.6.1. I've reviewed this guide against [Neconyan 1.6.1](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.1) at commit **874001fc** on 29 November 2026. They won't appear in 1.6.0. In 1.6.1 a new account started with 49 agents; the screenshots above now show the lighter 1.6.2 starter set instead.
 
 !!! info "New in 1.6.2"
-    The Agents page now opens on three tabs, **My agents**, **Library** and **Connections & defaults**, and a new account starts with a smaller set of helpers. I've reviewed this guide against [Neconyan 1.6.2](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.2) at commit **add3940d** on 4 December 2026. They won't appear in 1.6.1, where the tabs are **Manage agents** and **Connections & defaults** and **Browse library** is a button. The screenshots above still show that 1.6.1 layout.
+    The Agents page now opens on three tabs, **My agents**, **Library** and **Connections & defaults**, and a new account starts with a smaller set of helpers. I've reviewed this guide against [Neconyan 1.6.2](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.2) at commit **add3940d** on 4 December 2026, and retook the screenshots above on 4 December 2026 to match. They won't appear in 1.6.1, where the old layout put **Manage agents** and **Connections & defaults** as tabs with a **Browse library** button.
 
 ## Start with one helper
 

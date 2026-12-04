@@ -26,15 +26,15 @@ Catelier is where you build character cards. Write one yourself, ask a model to 
 === "Computer"
 
     <figure class="screenshot" markdown>
-    [![Catelier on desktop with Mara Fenwick's character dossier](../assets/images/screenshots/desktop-catelier.webp)](../assets/images/screenshots/desktop-catelier.webp)
-    <figcaption>Keep the character's background, voice and opening scene in a draft.</figcaption>
+    [![Catelier on desktop with Mara Fenwick's character dossier, reference context and conversion controls](../assets/images/screenshots/desktop-catelier.webp)](../assets/images/screenshots/desktop-catelier.webp)
+    <figcaption>Keep the character's background, voice and reference context together in the dossier before generating the card.</figcaption>
     </figure>
 
 === "Phone"
 
     <figure class="screenshot screenshot--phone" markdown>
-    [![Catelier on a phone with a demonstration character dossier](../assets/images/screenshots/phone-catelier.webp)](../assets/images/screenshots/phone-catelier.webp)
-    <figcaption>Work on the dossier before filling in the rest of the card.</figcaption>
+    [![Catelier on a phone showing Mara Fenwick's dossier, reference context and Convert dossier to card](../assets/images/screenshots/phone-catelier.webp)](../assets/images/screenshots/phone-catelier.webp)
+    <figcaption>Pick the fields to fill, add read-only reference context if needed, then convert the dossier.</figcaption>
     </figure>
 
 ## Ask for help with the writing
