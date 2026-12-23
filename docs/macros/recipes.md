@@ -8,7 +8,7 @@ quote: 'Pick the example that solves your problem. You can leave the rest for an
 
 Try these in a test chat. The first uses core macros. The remaining examples use Macro Enhanced too. Macros that save values change the chat when evaluated.
 
-**Check where the prompt is built.** The greeting and the `setvar` line use core macros and work anywhere. The other examples use Macro Enhanced. They work in ordinary Roleplay replies. They stop a Conversation reply, a Deep Swipe or a reply with a selected Notebook context before the model request. Try them in the Macro Enhanced Playground, and read [Macro Enhanced in Roleplay prompts](index.md#macro-enhanced-in-roleplay-prompts) before putting them in a card.
+**Check where the prompt is built.** The greeting and the `setvar` line use core macros and work anywhere. The other examples use Macro Enhanced. They work in ordinary Roleplay replies. In 1.6.2 they stop a Conversation reply, a Deep Swipe or a reply with a selected Notebook context before the model request. In the **1.7.0 preview**, [Conversation](../workspace/conversation.md#reply-notes) sends unsupported macros as typed. Try them in the Macro Enhanced Playground, and read [Macro Enhanced in Roleplay prompts](index.md#macro-enhanced-in-roleplay-prompts) before putting them in a card.
 
 ## A greeting that follows the selected names
 

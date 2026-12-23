@@ -20,7 +20,7 @@ Yes, through a browser or Home Screen window while Neconyan runs on another comp
 
 ## What is Simple Mode?
 
-An optional smaller layout. Existing accounts keep their current layout, and a new account keeps the full sidebar unless Nori's offer is accepted. **Yes, keep it simple** hides power tools such as Mewmory, Chat Archive, Extensions and the other Fine-tuning pages without deleting or switching them off. **Show all features** in the sidebar brings everything back, and **Settings → Appearance → Simple Mode** turns it on again. [Find your way around](../workspace/index.md#keep-the-sidebar-simple) explains what stays.
+An optional smaller layout. Existing accounts keep their current layout, and a new account keeps the full sidebar unless Nori's offer is accepted. **Yes, keep it simple** hides power tools such as Mewmory, Chat Archive, Extensions and the other Fine-tuning pages without deleting or switching them off. **Show all features** in the sidebar brings everything back, and **Settings → Appearance → Simple Mode** (1.6.2) or **Settings → Layout → Simple Mode** (1.7.0 preview) turns it on again. [Find your way around](../workspace/index.md#keep-the-sidebar-simple) explains what stays.
 
 ## Can I keep using my SillyTavern characters?
 
@@ -32,7 +32,7 @@ They are stored on the Neconyan server you're using, under its account and acces
 
 ## Does closing the tab stop a reply?
 
-Not usually. With **In the browser (recommended)** selected under **Settings → Chat & Writing → Chat & messages → Replies → Where replies are written**, ordinary Roleplay replies run in the page, but the server holds most single-character replies when the page closes. Reopen the same chat to collect the result. A finished reply waits for 15 minutes, or 24 hours if the request carried chat context. Agents that run after a reply aren't replayed for a held reply. With **On the server** selected, the ordinary reply and its after-reply Agents keep going after you close the page or your phone sleeps.
+Not usually. With **In the browser (recommended)** selected under **Settings → Chat & Writing → Chat & messages → Replies → Where replies are written** (1.6.2) or **Settings → Advanced → Reply streaming → Where replies are written** (1.7.0 preview), ordinary Roleplay replies run in the page, but the server holds most single-character replies when the page closes. Reopen the same chat to collect the result. A finished reply waits for 15 minutes, or 24 hours if the request carried chat context. Agents that run after a reply aren't replayed for a held reply. With **On the server** selected, the ordinary reply and its after-reply Agents keep going after you close the page or your phone sleeps.
 
 Conversation replies, Scratchpad, replies that need a Notebook context and saved server workflows such as Deep Swipe always keep running on the server while it's available. Use **Stop** to cancel any of them. Closing the page doesn't cancel anything. Restarting or stopping the whole app interrupts its server and loses held replies.
 
@@ -49,6 +49,8 @@ From 1.3.0, a notice that closes by itself stays up for at least 5 seconds, so y
 ## Why doesn't Conversation show my Roleplay messages?
 
 They use separate histories. Conversation also has persona-specific histories and branches. Check the mode, persona, server and account before concluding that data was deleted.
+
+If you did delete it, check your [backups](backups.md). In the **1.7.0 preview**, try the [Litterbox](litterbox.md) first.
 
 ## Do all helpers see all my notes?
 

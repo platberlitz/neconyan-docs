@@ -107,13 +107,15 @@ Some app-install and browser features require HTTPS, a secure web address. Plain
 
 ## Notifications {#notifications}
 
-Open **Settings → System & Device → Notifications** and turn on **Push notifications**. It's off by default, belongs to this device and account, and asks for permission when you turn it on.
+Open **Settings → System & Device → Notifications** (1.6.2) or **Settings → Privacy & alerts → Notifications** (1.7.0 preview) and turn on **Push notifications**. It's off by default, belongs to this device and account, and asks for permission when you turn it on.
+
+**1.7.0 preview:** If you switched apps just as a reply started on your iPhone and see **Reply not confirmed**, reopen the chat and check for it before sending again. Neconyan couldn't confirm the result with the server.
 
 In a browser, notifications need HTTPS or localhost, browser push support and a service worker, a script the browser runs in the background. The plain home-network HTTP address in this guide doesn't provide them. On iPhone and iPad, an HTTPS Neconyan site also needs to be added to the Home Screen and opened there. The standalone iPhone app uses native notifications instead. Allow them when asked and keep its local server running. Message previews can appear on the lock screen. If the system blocks them, allow notifications in iOS settings, then turn the switch on again. [Conversation's device notifications](../workspace/conversation.md#notifications) covers the shared limits.
 
 ## Keep an Android browser tab open
 
-In an Android browser, **Settings → System & Device → Leaving the tab** offers **Stay open in the background**. It's off by default and applies to that device only. Turning it on plays a sound too quiet to hear while Neconyan is hidden, so Chrome is less likely to unload the tab when you switch away.
+In an Android browser, **Settings → System & Device → Leaving the tab** (1.6.2) or **Settings → Account & data → Memory saving → Leaving the tab** (1.7.0 preview) offers **Stay open in the background**. It's off by default and applies to that device only. Turning it on plays a sound too quiet to hear while Neconyan is hidden, so Chrome is less likely to unload the tab when you switch away.
 
 It uses more battery, shows a media notification and can pause music in other apps. Start with a short reply to see how your phone's battery manager reacts before relying on it for a long scene. The switch is hidden in the Android app, which manages its own background work.
 

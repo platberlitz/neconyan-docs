@@ -88,7 +88,9 @@ A few kinds of reply still build their prompts on the server, where only core ma
 - Protected **Guided** corrections and **Deep Swipe** replacements
 - Background requests
 
-If one of those prompts uses a Macro Enhanced macro, for example in a character description, preset prompt, lorebook entry or earlier message, the reply stops before anything is sent to the model:
+**1.7.0 preview:** [Conversation](../workspace/conversation.md#reply-notes) sends a macro the server can't run as typed, even on a saved connection profile. Replace browser-only macros if you don't want the model to read the braces and everything inside them. The browser-only restriction still applies to server Roleplay prompts.
+
+In 1.6.2, if one of those prompts uses a Macro Enhanced macro, for example in a character description, preset prompt, lorebook entry or earlier message, the reply stops before anything is sent to the model:
 
 ```text
 The {{name}} macro is browser-only in Macro Enhanced and cannot run in a server prompt. Remove it or use a supported core macro.

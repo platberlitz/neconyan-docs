@@ -63,6 +63,14 @@ If another device or action changed the note, use **Compare**. Then choose **Use
 
 History and Trash help recover earlier work. Export important notebooks separately as part of your backup routine.
 
+## Delete a whole notebook {#delete-notebook}
+
+**1.7.0 preview:** Export the notebook first if you want a copy. Choose **Delete notebook** beside **Rename notebook**. On a phone open **Notebook options** first. Check the name and note count. **Keep notebook** cancels.
+
+Confirming permanently deletes every note in that notebook, including its Trash. It doesn't go to the [Litterbox](../help/litterbox.md). Obsidian sync stops for that notebook. Lore you've already published stays in its lorebooks. If it was your only notebook, you'll get a new empty one.
+
+To remove just one note, use **Delete** above the note. That one goes to Trash.
+
 ## Organise and link
 
 Properties hold tags, aliases, a note type and custom fields. Use folders and clear titles to keep related work findable. Links such as these connect notes within a notebook:

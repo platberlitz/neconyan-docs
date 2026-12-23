@@ -39,6 +39,10 @@ Scratchpad is a side conversation for ideas, continuity checks and proposed edit
 
 ## Open a discussion
 
+**1.7.0 preview:** Use **Ask in Scratchpad** on Home or under someone's name in **Choose an assistant**. In an empty General session try **How do I…** for a walkthrough or **Everyday question** for anything else. Press **Full screen** beside **Sessions** to hide the header on a phone or computer.
+
+The count while you're typing is an estimate. **Session tokens** adds up counted messages and replies, including your own edits, with thinking shown separately. It won't tell you exactly what the next request costs. Check the shared context too.
+
 1. Open **Scratchpad** from the workspace or chat tools, or **Ask Scratchpad** from a notebook note.
 2. Choose an assistant under **Talking with** and a connection.
 3. Check **Show preview** to see what you're sharing, then send your question.
@@ -122,6 +126,8 @@ Open **Assistants → Your assistants**. **Add a new assistant** takes a name an
 **Edit → Save assistant** changes future replies. Deleting an assistant removes it from your library, but old sessions keep the copy they used. You can keep up to 24 assistants.
 
 ## Check exactly what it will read
+
+**1.7.0 preview:** To send a whole book, open **Context → Sharing → Story and lore → Lorebook entries** and tick **Share every entry**. In a chat, turn **Lorebook entries** on too. This bypasses the usual 40-entry limit and can fill the model's context. **Never**, disabled entries and entries hidden from assistants stay out. Check **Show preview** before sending.
 
 From 1.6.0, **Context** opens with **What Scratchpad will read**, a short line of labels such as the number of messages, the card, your persona and any lorebooks, plus **Show preview**. Below it are three tabs:
 

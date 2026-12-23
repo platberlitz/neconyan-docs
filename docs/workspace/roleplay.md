@@ -69,6 +69,8 @@ Version 1.5.6 smooths this further:
 
 If a service starts a reply and then sends nothing for five minutes, the attempt ends with **The AI service stopped sending the reply.** The wait for the first words isn't limited, so a slow local model isn't cut off. [Troubleshooting](../help/troubleshooting.md#a-reply-comes-back-empty-or-stops-halfway) covers what to check.
 
+**1.7.0 preview:** A reply that uses tools keeps its text and pictures together. Expand the steps to see what happened, or show the actions for an individual message. When taking a screenshot, tick **Split long screenshots into several images** to cut between messages. You can **Cancel** while it's working.
+
 ## Run a group scene
 
 Choose how the group takes turns:
@@ -86,6 +88,20 @@ Use **Scene** to set the location and mark who is present. **Whisper** reaches m
 ??? info "Scene Director requests"
 
     The director reads the member cards and up to eight recent messages, then chooses up to three speakers. It never picks you. From 1.6.0 it waits up to 30 seconds by default; change **Director timeout** under **Group Controls**, anywhere from 1 to 300 seconds. If it gives no usable answer, the usual order picks instead and a warning says so once per chat. The **Scene** panel shows its last pick and why.
+
+### Group turns {#group-turns}
+
+**1.7.0 preview:** Tap the faces above the message box in the order you want them to answer. The numbers show the queue. Tap again to take someone out. **Speak now** gets a reply straight away, **Speaks next** queues one for your next message. In **Manual**, send your line, then choose someone or tap **Pick for me**.
+
+Tap **Scene** or the line above the faces. Under **Who is here**, bring someone back or use **All here**. **Away** means they miss what's said. **Mute** stops them speaking. For a private aside, use **Whisper** and pick present, unmuted members. **More** on a face opens the long-press menu, including **Use as Narrator / GM**.
+
+In the group editor, use **Cast** for members, **Turns** for the speaking order, **Opening** for the greeting and **Fine-tuning** for more controls. To give one member a different model:
+
+1. Save the group. In **Cast**, open their **Details → Connection**.
+2. Choose a saved profile of the same kind as the chat, either Chat Completion or Text Completion. Their replies use its service, key and model, with the chat's prompt. **Typed model** keeps an older choice on the chat's connection.
+3. If the profile's missing or incompatible, their turn stops. Choose another profile or **Use the chat's connection**. Server replies follow the same choice.
+
+Check everyone's **Character's Note**, linked lorebooks and individual **Character Author's Note** if a prompt suddenly gets long. Every present, unmuted member brings theirs to each reply. **Dialogue Colors → Refresh member colours** copies their solo colours again. For one recap after everyone replies, see [group Companions](../helpers/agents.md#group-companions).
 
 ### Who heard what {#who-heard-what}
 
@@ -106,7 +122,7 @@ From 1.6.0, each group member only remembers the lines they were there to hear. 
 
 ## Images in replies
 
-Open **Settings → Appearance → Avatar & Chat Styles → Review chat images** to choose what the model receives:
+Open **Review chat images** under **Settings → Appearance → Avatar & Chat Styles** in 1.6.2 or **Settings → Privacy & alerts → Privacy** in the 1.7.0 preview to choose what the model receives:
 
 - **Send the image** needs a model that can read images and **Send inline media** enabled.
 - **Use a description** sends the written description.
@@ -117,7 +133,9 @@ Press **Save choice** after choosing. Account or chat settings that say **Don't 
 
 ## Chat and writing settings
 
-Start with **Settings → Chat & Writing**:
+**1.7.0 preview:** Look under **Settings → Chat** for messaging and character prompts. For **Where replies are written**, open **Advanced → Reply streaming**. Leave Simple Mode to see **Advanced**.
+
+In 1.6.2, start with **Settings → Chat & Writing**:
 
 - **Chat & messages → Chat window** controls chat links and **Reopen your last chat**. Both start off. Links work on your installation and account; they aren't public copies.
 - **Chat & messages → Sending** includes whether the keyboard opens automatically.
@@ -147,6 +165,8 @@ After an update, Neconyan can recover a completed server reply that wasn't attac
 If the chat has changed, inspect **Server requests** rather than resending. Cancelled or dismissed work isn't restored automatically. Recovery waits until normal startup if you're in Safe Mode.
 
 ## Keep prompt switches beside the chat
+
+**1.7.0 preview:** On a computer you can also switch [individual options](model-settings.md#prompt-options) in a pinned prompt. If none take effect, check that the prompt itself is on.
 
 On a computer, Chat Completion prompts can be pinned beside the chat. Pinning makes a switch easier to reach; it doesn't enable the prompt. The panel follows the preset's order and disappears when you unpin the last item.
 
@@ -228,6 +248,8 @@ From 1.6.0, the **Full screen** button beside each note opens a larger editor, w
     </figure>
 
 ## Manage saved chats {#saved-chats}
+
+**1.7.0 preview:** If you just deleted the wrong chat, press **Undo** within eight seconds or open [Litterbox](../help/litterbox.md). If the character or group is missing too, restore that first.
 
 Use **Switch chat** to search and reopen a conversation. For file actions, choose **View chat files** on desktop or **Manage files** in the phone's chat tools.
 

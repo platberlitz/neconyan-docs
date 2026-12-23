@@ -10,7 +10,7 @@ Macro Enhanced provides one set of pronouns for your **persona** and another for
 
 The default is **they/them**. A chat-specific override takes priority over the saved choice. These settings are separate from the three guide preferences on this documentation site.
 
-**Browser prompts only.** The pronoun macros only run in the browser. Ordinary Roleplay replies build their prompts there, so they work. Conversation replies, Deep Swipe and replies with a selected Notebook context build their prompts on the server. If one of those prompts uses one of these macros, the reply stops before the model request. Test the macros in the Macro Enhanced Playground. [Macro Enhanced in Roleplay prompts](index.md#macro-enhanced-in-roleplay-prompts) has the full list. If a card also has to work in those server prompts, write the pronouns out in plain text.
+**Browser prompts only.** The pronoun macros only run in the browser. Ordinary Roleplay replies build their prompts there, so they work. Conversation replies, Deep Swipe and replies with a selected Notebook context build their prompts on the server. In 1.6.2, using one there stops the reply before the model request. In the **1.7.0 preview**, [Conversation](../workspace/conversation.md#reply-notes) sends an unsupported macro as typed. It still can't run it. Test the macros in the Macro Enhanced Playground. [Macro Enhanced in Roleplay prompts](index.md#macro-enhanced-in-roleplay-prompts) has the full list. If a card also has to work in those server prompts, write the pronouns out in plain text.
 
 ## A sentence that adapts
 

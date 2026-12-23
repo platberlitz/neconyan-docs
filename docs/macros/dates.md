@@ -8,7 +8,7 @@ quote: 'For a story date, save the date you chose. The real-world clock keeps mo
 
 Core time macros read the real-world clock. Macro Enhanced adds `dateadd`, `datediff` and `dateformat` for working with a date you supply.
 
-**Browser prompts only.** `dateadd`, `datediff` and `dateformat` only run in the browser. Ordinary Roleplay replies build their prompts there, so they work. Conversation replies, Deep Swipe and replies with a selected Notebook context build their prompts on the server. If one of those prompts uses one of these macros, the reply stops before the model request. Test the macros in the Macro Enhanced Playground. [Macro Enhanced in Roleplay prompts](index.md#macro-enhanced-in-roleplay-prompts) has the full list. The core time macros work everywhere.
+**Browser prompts only.** `dateadd`, `datediff` and `dateformat` only run in the browser. Ordinary Roleplay replies build their prompts there, so they work. Conversation replies, Deep Swipe and replies with a selected Notebook context build their prompts on the server. In 1.6.2, using one there stops the reply before the model request. In the **1.7.0 preview**, [Conversation](../workspace/conversation.md#reply-notes) sends an unsupported macro as typed. It still can't run it. Test the macros in the Macro Enhanced Playground. [Macro Enhanced in Roleplay prompts](index.md#macro-enhanced-in-roleplay-prompts) has the full list. The core time macros work everywhere.
 
 Use an unambiguous date such as `2026-10-07`. Local time and language depend on where the prompt is processed. A server and a browser can have different time zones.
 

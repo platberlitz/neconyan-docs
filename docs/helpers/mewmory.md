@@ -91,6 +91,12 @@ Sharing is opt-in for each memory. In **Archive**, tick the memories, then choos
 
 **Bring into this chat** copies one in as your own note in that chat. **Stop sharing** withdraws it. Nothing crosses over until you bring it in, and a memory you already brought in stays if sharing stops later.
 
+## Save a supporting character {#npc-reference}
+
+**1.7.0 preview:** In a saved Roleplay chat, open **Now → Active NPCs → Add NPC reference**. Write down who the character is. Under **Based on these messages**, tick their introduction, then **Save memory → View in Archive**. If the greeting's older than the 60 recent messages, open **Mewmory for this message** on the greeting itself and choose **Add NPC reference**.
+
+Check details still missing a source. Medium and high importance need a supporting chat message. If Scratchpad proposes a character or an event, match the words and speaker before saving it. Scratchpad can call the first shared line `#0` where Mewmory says **Message 1**. For a promise, check its outcome before assuming it's still outstanding.
+
 ## Tidy the Archive {#archive-tools}
 
 Open **Mewmory → Archive** in a saved chat. These tools change how memories are used. They don't touch the chat messages.

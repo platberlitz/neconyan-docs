@@ -10,9 +10,17 @@ This is the official Neconyan handbook, built with [Material for MkDocs](https:/
 
 ## Version and scope
 
+I've reviewed the changed guides for the **unpublished Neconyan 1.7.0 staging candidate** against source [`4d547734`](https://github.com/platberlitz/Neconyan/tree/4d5477344c6390d22f32878fc9549fd300d192a5) on **24 December 2026**. The latest published release is **1.6.2**. Anything marked **1.7.0** is a preview of what's coming to `main`.
+
+This refresh adds [a guide to the upcoming release](upcoming.md), including Meownuscript, Boxes & Kitties, the Litterbox and where to find things in Settings. I've also updated the guides for group Roleplay, cards, helpers, images and model connections.
+
+There are 59 pages and 31 demonstration screenshots. I've kept the reference for 201 registered macros at its October snapshot and covered the new [cast names](../macros/characters.md#cast-names) and [group turns](../workspace/roleplay.md#group-turns) separately.
+
+### Published releases
+
 I reviewed the changed guides for [Neconyan 1.6.2](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.2) on **4 December 2026**, released at [`add3940d`](https://github.com/platberlitz/Neconyan/tree/add3940d5a050cac286642d84f200fa59e2648e8).
 
-This edition adds:
+That edition added:
 
 - the Agents page's [three tabs and lighter starter set](../helpers/agents.md), with a **Library** tab in place of **Browse library**
 - separate [display and character names](../workspace/characters.md) on a character card
@@ -29,6 +37,8 @@ The macro catalogue keeps its reviewed 7 October snapshot. The group scene macro
 The practical guides focus on common tasks and link to longer references when you need the details. Those references may change after this edition. Model features still depend on your provider and model supporting them.
 
 ## Screenshots and artwork
+
+The two [Litterbox](litterbox.md) pictures show the 1.7.0 preview with demonstration data. I've kept the earlier screenshots below, so you'll see Story Mode and the older sidebar in those.
 
 I retook every workspace screenshot on a computer and a phone viewport on 27 November 2026 from the 1.6.0 release branch, whose app code matched [Neconyan at 73555b9c](https://github.com/platberlitz/Neconyan/tree/73555b9c888a11d32519b179e56c860b89ec6cff) apart from a later Conversation save fix that doesn't change how these screens look. I used the default Calico Dark colours, opaque panels and demonstration chats, notes and posts with the bundled assistants. The Proofreader example runs the real edit-history workflow with a fixed sample response from a local test service, not a live model conversation.
 
