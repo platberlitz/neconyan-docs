@@ -8,6 +8,8 @@ quote: "You can change the colours without changing the model. You can also hide
 
 Open **Settings → Appearance** to change how Neconyan looks. Appearance controls don't make model requests, and a visual theme is separate from a model preset.
 
+**1.7.0 preview:** Under **Appearance**, look for **Chat style**, **Fonts** and **Theme** where this guide uses the 1.6.2 names **Avatar & Chat Styles**, **Google Font** and **UI Theme**. **Layout** now holds **Top Bar Label**, **Moving UI** and the bottom bar buttons under **On this computer** or **On this phone**. For **Pop-up position**, use **Privacy & alerts → Notifications**.
+
 ## Appearance controls
 
 | Control | What it changes |
@@ -115,7 +117,7 @@ On a phone, the setting keeps the phone layout but changes the control size. Inc
 
 ## Choose the bottom bar buttons
 
-**Settings → System & Device → Desktop → Bottom Bar Buttons** (use **Mobile** on a phone) lists the controls below **Show Bottom Chat Bar**. Untick one to hide it. Tick it again to bring it back. Use the arrows to move it within **Main bar** or **Chat actions**, and **Reset to defaults** to restore every control and the original order.
+In 1.6.2, **Settings → System & Device → Desktop → Bottom Bar Buttons** (use **Mobile** on a phone) lists the controls below **Show Bottom Chat Bar**. Untick one to hide it. Tick it again to bring it back. Use the arrows to move it within **Main bar** or **Chat actions**, and **Reset to defaults** to restore every control and the original order.
 
 One layout covers desktop and phone. It is saved in this browser, so it follows the device rather than your account. Hiding the search field closes an open search. If every chat action is hidden, that row tucks itself away. Simple Mode still hides its own controls on top of your choices.
 
@@ -126,6 +128,8 @@ Open **Appearance → Movable panels** to switch on dragging and resizing for su
 The built-in layouts are **Pop-outs on the Right**, **Writing Desk**, **Centred Card** and **Compact Corner**. They place supported pop-outs such as Author's Note, CFG and token probabilities. They don't move the main chat or workspace side panels. Save your own layout after arranging the pop-outs you use.
 
 ## Change dialogue colours
+
+**1.7.0 preview:** **Add current card** in Dialogue Colors uses the name you set for `{{char}}`. On a [cast card](characters.md#cast), **Refresh cast colours** copies the linked solo colours again. In a group, choose **Refresh member colours**.
 
 For one ordinary quotation colour, use **Theme Colors → Quote Text**. Accent Profiles can replace this colour when you apply an accent.
 
@@ -163,6 +167,8 @@ From 1.5.6, **Tracker overrides** has a **Search by tracker or agent name** box.
 
 ## Termeownal palettes
 
+**1.7.0 preview:** The main Termeownal UI command is `/nnterm`. Existing Quick Replies using `/sbterm` still work.
+
 **Appearance → Termeownal UI → Palette** offers 44 colour schemes, plus **Inherit Active Theme**.
 
 1.3.4 added **Catppuccin Mocha**, **Tokyo Night**, **Rosé Pine**, **Monokai**, **Commodore 64**, **Tuxedo Cat**, **Solarized Light** and **Sakura Latte**.
@@ -171,7 +177,7 @@ From 1.5.6, **Tracker overrides** has a **Search by tracker or agent name** box.
 
 ## Low-memory mode
 
-**Settings → System & Device → Memory and performance → Low-memory mode** keeps Neconyan responsive on phones and computers with limited memory. It is saved per browser or device and offers **Auto**, **On** and **Off**.
+Find **Low-memory mode** under **Settings → System & Device → Memory and performance** in 1.6.2 or **Settings → Account & data → Memory saving** in the 1.7.0 preview. It keeps Neconyan responsive on phones and computers with limited memory. It is saved per browser or device and offers **Auto**, **On** and **Off**.
 
 **Auto** turns on when the browser reports 2 GB of memory or less, or when the Android app reports a low-memory device or 3 GiB of total memory or less. When active, it turns on **No Blur Effect** and keeps 25 recent messages rendered in Roleplay and Conversation instead of larger history windows. Any of those settings you change yourself stays as you set it until you press **Use automatic recommendations**. Changing the Roleplay message limit while a chat is open asks you to reopen the chat to apply the new limit.
 
@@ -179,7 +185,7 @@ From 1.5.6, **Tracker overrides** has a **Search by tracker or agent name** box.
 
 ## Keep images out of replies
 
-**Settings → Appearance → Avatar & Chat Styles** also holds **Don't send chat images to the model** and **Review chat images**. The switch keeps image files and their saved descriptions out of new automatic replies across the account. Pictures stay visible and existing text stays text. The button opens the review panel for the open chat.
+**Settings → Appearance → Avatar & Chat Styles** (1.6.2) or **Settings → Privacy & alerts → Privacy** (1.7.0 preview) also holds **Don't send chat images to the model** and **Review chat images**. The switch keeps image files and their saved descriptions out of new automatic replies across the account. Pictures stay visible and existing text stays text. The button opens the review panel for the open chat.
 
 [Roleplay](roleplay.md#images-in-replies) explains the per-message choices, [Conversation](conversation.md#review-image-input) has its own panel, and [Something went wrong](../help/troubleshooting.md#image-input-needs-attention) covers repair and recovery.
 

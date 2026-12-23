@@ -80,6 +80,7 @@ extra_javascript:
   - assets/javascripts/guides.js
 nav:
   - Meowlcome: index.md
+  - What's coming in 1.7.0: help/upcoming.md
   - First paws:
       - Start here: start/index.md
       - Install on a computer: start/computer.md
@@ -94,6 +95,8 @@ nav:
       - Conversation: workspace/conversation.md
       - Meower: workspace/meower.md
       - Story Mode: workspace/story-mode.md
+      - Meownuscript: workspace/meownuscript.md
+      - Boxes & Kitties: workspace/boxes-and-kitties.md
       - Characters and personas: workspace/characters.md
       - Lorebooks: workspace/lorebooks.md
       - Model and prompt settings: workspace/model-settings.md
@@ -109,6 +112,7 @@ nav:
       - Included tools: helpers/tools.md
   - Help and reference:
       - Something went wrong: help/troubleshooting.md
+      - Litterbox: help/litterbox.md
       - Updates and backups: help/backups.md
       - Device sync: help/device-sync.md
       - Words you will meet: help/glossary.md

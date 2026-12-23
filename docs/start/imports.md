@@ -20,6 +20,8 @@ Cards don't contain your whole setup. Chats, connection keys, account settings a
 
 A card whose embedded sprites are damaged still imports as a character, without those embedded sprites. Open **Characters & Lore → Character Expressions** afterwards and add the missing images.
 
+**1.7.0 preview:** For a link, open **Import from URL** and expand **Supported sources** below the address box to check the format, including Botbooru. Paste a Wyvern character link, even one copied from a creator's profile, to bring in the portrait and lorebook. **BotSearcher** accepts those links too. On JanitorAI cards with hidden definitions, check the first greeting before rearranging the alternatives. The first intro now comes through in its proper place.
+
 ## Bring chats from another installation
 
 Import or select the source character first. In **Characters → Import**, use **Bring your chats too**, then **Import chat files**. The same action is also in **Chat History → Import from another instance → Import Chat**. Character chat imports accept JSON or JSONL files, up to 64 files and 64 MiB in total per batch. JSONL files can be selected in the Android file picker too.
@@ -32,7 +34,7 @@ If the import is interrupted, retry with the same source files and the same opti
 
 ## Import selected libraries
 
-Open **Settings → System & Device → Import & Restore**. Choose a compatible source folder or backup ZIP, then select what you want:
+Open **Settings → System & Device → Import & Restore** in 1.6.2 or **Settings → Account & data → Import & Restore** in the 1.7.0 preview. Choose a compatible source folder or backup ZIP, then select what you want:
 
 | Selected library | What it brings |
 | --- | --- |

@@ -27,6 +27,16 @@ Open the character editor, then choose **Link to Lorebook** from its management 
 
 To find an entry by its title, keywords or saved text across your account, use [Search everything](index.md#search-everything). Finding an entry doesn't activate it in the current chat.
 
+## Bring someone in before their name comes up
+
+**1.7.0 preview:** Open **Lorebooks → Lorebook settings → Natural activation**. I'd start with a single entry per reply. A surprise visitor is fun. Six of them need a bigger table.
+
+- **Random chance** rolls once per reply. Set **Chance per reply** and cap the result with **Entries per reply**.
+- **Let AI choose** sends recent messages and short previews of up to 24 eligible entries to a model. Under **Model for choosing lore**, pick a saved profile or a **Decision preset**. An online choice can cost you an extra request. Use **API key for this preset → Save API key** for a separate provider key. OpenRouter and Nano-GPT can use the key in Connections. Local presets don't need one.
+- Choose **Off** to stop both. To keep just one entry out of both, tick **Exclude from natural activation** on that entry. This goes with the book when you export it. Keywords and Pawthfinder can still bring it in.
+
+For a duo card that already describes both people, open the saved card's **More... → Link to Lorebook → Excluded entries → Choose entries**. Check **Suggested for this card**, tick the duplicates and press **Save exclusions**. This also blocks keywords, constant entries, lore macros and Pawthfinder for that card. Other cards can still use the same book.
+
 ## Why an entry might not appear
 
 Three things must be true:
@@ -74,6 +84,8 @@ Entries without a group label aren't affected. If an entry you expected is missi
 Marking entries doesn't enable a disabled Vectorization tool. If **Search all enabled entries** is already on, it also searches enabled entries that haven't been individually marked.
 
 ## Inspect activation with World Info Lab
+
+**1.7.0 preview:** Attach saved books directly in **Scan**. Include your active books to check how they work together, or leave them out to test one book alone. You don't have to link it to a character first.
 
 Press **World Info Lab** in the Lorebooks library or in an open book. You can also use **Characters & Lore → World Info Lab** in the sidebar. Closing the workspace, or pressing ++escape++, returns you to the book you were in. In **Scan**, choose the current chat or pasted text, select the reply action to simulate and use **Run scan**.
 

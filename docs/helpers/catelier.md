@@ -37,6 +37,8 @@ Catelier is where you build character cards. Write one yourself, ask a model to 
     <figcaption>Pick the fields to fill, add read-only reference context if needed, then convert the dossier.</figcaption>
     </figure>
 
+**1.7.0 preview:** For a duo, open **Identity → Cast** and [add both characters](../workspace/characters.md#cast). Try `{{char1}}` and `{{char2}}` under **Macros & pronouns → Cast macros**. The preview uses the names in your draft, so you can check the greeting before you save.
+
 ## Ask for help with the writing
 
 Choose a connection in **Writing instructions**. Add fallback profiles if you want another connection tried when the first fails. Generated writing uses your model account. Typing your own text makes no request.

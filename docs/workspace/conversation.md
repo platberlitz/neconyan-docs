@@ -54,6 +54,8 @@ To keep long threads quick, Conversation shows the most recent 200 messages at a
 
 The Windows 98 and Windows XP shell styles, and Termeownal, keep their own Conversation look.
 
+**1.7.0 preview:** Each line of a character's reply arrives as a separate message, with a short pause in between. This includes groups, **Regenerate message** and **Rewrite reply with AI**. A code block stays together. Use ++shift+enter++ to keep a line break inside your own message.
+
 ## Watch replies arrive
 
 Open **DM settings**, then **Timing**. In a group, the same button opens **Group controls**. Under **Proactive Messaging**, tick **Streaming** to show reply text as it arrives. It starts off and is saved separately for each direct message and group.
@@ -65,6 +67,12 @@ The typing indicator is back in 1.5.5. A typing bubble and '*Name* is writing...
 If a provider starts a reply and then sends nothing for five minutes, the reply fails with **The AI service stopped sending the reply.** instead of waiting forever.
 
 If you reload or reopen the page while a reply is being written, Conversation reconnects to it instead of asking the model again.
+
+### Which note did the character read? {#reply-notes}
+
+**1.7.0 preview:** Check **Author's Note Override** first. Without one, replies use the card's **Character's Note**. **Creator's Notes** are for readers. **Regenerate message** also reads the description, personality and scenario.
+
+`{{user}}` and `{{char}}` work on a character's own connection profile too. If the server can't run a macro, the model can see it exactly as you typed it. Replace it with the actual text if it matters. On the active connection, a regex rule for AI replies can use capture groups and the user and character names. A rule containing another macro gets skipped. These rules don't rewrite weekly schedules.
 
 ## Message tools
 
@@ -90,6 +98,8 @@ Starting and finishing a game adds a short OOC note to the branch. Later replies
 
 ## New chat, branch or delete?
 
+**1.7.0 preview:** Deleting a thread from **Pals** can move all its branches to the [Litterbox](../help/litterbox.md). If you only want to try a different reply, branch first.
+
 **New branch** begins another branch while keeping the previous one. **Branch from here** copies the conversation up to the selected point so you can try another direction. A branch may also carry a memory summary, so it doesn't necessarily start with nothing remembered.
 
 Deleting history is a different operation. Read the confirmation rather than using Delete as a shortcut for starting fresh.
@@ -102,7 +112,7 @@ Scheduled actions still depend on the Neconyan server running. Closing a page is
 
 ## Device notifications {#notifications}
 
-Open **Settings → System & Device → Notifications** and turn on **Push notifications**. It's off by default and belongs to this device and account, so enable it on each device you want to hear from. Permission is requested when you turn it on, not while Neconyan starts.
+Open **Settings → System & Device → Notifications** (1.6.2) or **Settings → Privacy & alerts → Notifications** (1.7.0 preview) and turn on **Push notifications**. It's off by default and belongs to this device and account, so enable it on each device you want to hear from. Permission is requested when you turn it on, not while Neconyan starts.
 
 When it's on, Neconyan sends visible toasts and new Conversation DMs as device notifications. Conversation DMs still follow **Mute this DM**, **Priority** and quiet hours. Other toasts appear only when Neconyan would show them on the page. Message previews can appear on the lock screen, so turn the setting off on a shared device if that matters.
 
@@ -118,7 +128,7 @@ A device notification opens or focuses Neconyan. It doesn't jump straight to the
 
 ## Review image input
 
-While a Conversation chat is open, **Settings → Appearance → Avatar & Chat Styles → Review chat images** opens **Conversation images**. It offers **Don't send chat images to the model** and **Don't send this branch's images to the model**, then a row for each picture in the branch.
+While a Conversation chat is open, **Settings → Appearance → Avatar & Chat Styles → Review chat images** (1.6.2) or **Settings → Privacy & alerts → Privacy → Review chat images** (1.7.0 preview) opens **Conversation images**. It offers **Don't send chat images to the model** and **Don't send this branch's images to the model**, then a row for each picture in the branch.
 
 For each picture, choose **Send the image**, **Use a description** or **Show only**, then press **Save choice**. A typed description can be up to 16 KiB. The account and branch switches override the individual choices in their scope.
 

@@ -45,12 +45,24 @@ Agents do recurring jobs around a reply: add instructions, rewrite prose or keep
 
 Under **My agents**, the **All agents**, **Switched on** and **Pinned** tabs and the **Types** row filter the list. From 1.6.2, the **Types** row only shows types you have. **Connections & defaults** holds the shared settings, in sections that open when you press their headings. **More actions** on a card includes Export and Delete.
 
+**1.7.0 preview:** To recover an Agent or a starter kit you made, open the [Litterbox](../help/litterbox.md#conversations-and-agents). Check which chat types the Agent is on for afterwards. A separate copy starts off.
+
 The page remembers your selected tab and folded categories, so reopening Agents doesn't reset the list you were using.
 
 **Save changes** applies Quick settings. **Open full editor** saves them before opening the complete editor. When you edit several selected Agents at once, fields you don't touch stay as they were.
 
 ??? info "Updating bundled Agents"
     The version beside a saved Agent describes that copy. The **Library** tab shows the available template version. **Agent updates ready → Update all** lists the outdated copies. Before replacing them, it warns about prompts you've edited. Connection overrides stay, and so do your Companion, context, enabled, pin and order choices. **Dismiss** hides the banner until a newer update. The individual **Update** buttons remain.
+
+## Keep a trope out of a chat {#trope-guard}
+
+**1.7.0 preview:** Switch on **Trope Guard** in **Agents → My agents**. It's installed but off, including on existing accounts. If you've deleted it, use **Library → Add agent**.
+
+1. Pick **Global**, **This character card** (or **This group**) or **This chat only**. Enabled lists add together. I'd keep 'only one bed' out of a detective story without ruling it out of my entire library.
+2. Type in **Add a trope** and press Enter, paste one per line or open **Quick add to** and pick a list. Tap a suggestion again to remove it.
+3. Untick **Rewrite a reply automatically when a trope slips in** if you just want the warning. It's on by default. Press **Save and run** to check the scene.
+
+The reply model gets your list from the first reply. Trope Guard checks afterwards. A **Slipped** verdict can cost another request for one rewrite. Check **Caught and rewritten** for the names and **Fresh pivots** for alternatives.
 
 ## Bundled reply rewriters
 
@@ -112,6 +124,8 @@ From 1.6.0, you can edit a Memory Shard note by hand. Editing opens it section b
 
 ## See Proofreader's changes
 
+**1.7.0 preview:** Proofreader also checks stock lines when a character gets flustered, and whether a tail or another animal feature could move that way. If it keeps getting the species wrong, check the card and persona descriptions first.
+
 Find **Proofreader** under **My agents**, check its **Quick settings**, then switch it on with **Agents On**. It runs after a reply. **Apply to reply** on its card lets you try it on an existing reply first.
 
 From 1.5.6, an enabled Proofreader also checks the message an impersonation writes for you, including Guided Impersonate. The corrected draft goes into the message box, and nothing in the chat changes.
@@ -154,7 +168,7 @@ From 1.6.1, Pura's randomisers come installed, switched off, like the trackers. 
 
 From 1.6.2, a new account comes with only **Grounded Complication** from this list, switched off like the rest of the starter set. The other seven are in the **Library** tab, on their own or together in the **Pura's Randomisers Only** kit, which takes its agents from Director Preset v16. An account you already had keeps every randomiser 1.6.1 installed. One you delete stays deleted.
 
-A fresh account starts with seven switched-off helpers: Plot Compass, Position Tracker, Proofreader, Beat Planner, Scene Tracker, Status Tracker and Grounded Complication. Memory Shard is on as well, so the list shows eight cards instead of the 49 a new account had in 1.6.1. Everything else stays in the **Library** tab.
+A fresh 1.6.2 account starts with seven switched-off helpers: Plot Compass, Position Tracker, Proofreader, Beat Planner, Scene Tracker, Status Tracker and Grounded Complication. Memory Shard is on as well, so the list shows eight cards instead of the 49 a new account had in 1.6.1. The 1.7.0 preview adds [Trope Guard](#trope-guard).
 
 ## Bundled maps and trackers
 
@@ -169,7 +183,11 @@ From 1.6.0, **Level Up Companion** and **User-based Stats Generator** use your *
 
 Companion notes appear in the **Companion panel**. Each usually needs its own request. Their estimates are observations written by the model, not fixed game rules.
 
+**1.7.0 preview:** To change Reddit without changing the rest of **Chatroom**, edit **Companion notes → Site Prompts → Reddit**. Only the active site's prompt goes with the shared instructions in **What it does**. For your own site, choose **Custom** and fill in **Name** and **Prompt** in **Custom Style Library**.
+
 ## Give Plot Compass a direction
+
+**1.7.0 preview:** Expand **More objectives** at any level for character, short-term and long-term objectives. Its tick box covers all three. Renaming a card or chat keeps its objectives. A branch or checkpoint starts with a copy of the chat's objectives.
 
 **Plot Compass** is a Companion that proposes possible developments and a next move. It keeps planning notes instead of writing the next story reply, and feeds its latest note into future replies by default.
 
@@ -217,7 +235,11 @@ Under **Connections & defaults → Connection profiles**, choose a repair profil
 
 ## Order and dependencies
 
-**Connections & defaults → Execution rhythm → After-reply agents** has two choices:
+**1.7.0 preview:** In **Connections & defaults → Execution rhythm**, choose separately for **After-reply agents** and **Companion agents**. Try **One prompt** to send compatible tasks together in one request. Companions still get separate notes. Different connections, models or context choices can split the request, and a helper that needs another's result has to wait. A missing note can trigger a separate retry. **Library → Help me choose** explains the trade-offs.
+
+**Agent changes** and **Companion agents** show progress. **No changes** means the helper finished without editing anything. **Combining** means separate rewrites are being merged. **Hide Agent list** leaves just the progress and count. If a provider says the reply won't fit, helpers can try once with a smaller output limit. An outright refusal can send the request to your next fallback. Each attempt can cost credits.
+
+In 1.6.2, **Connections & defaults → Execution rhythm → After-reply agents** has these two choices, both still available in the preview:
 
 - **Run together** starts each helper on the original reply. Different rewrites may need one extra request to combine them.
 - **Run one at a time** passes each result to the next helper in order. It takes longer but avoids that combining request.
@@ -251,7 +273,17 @@ This only affects new notes. Saving doesn't rerun old ones or switch on a disabl
 
 A Companion's editor has **Skip user messages** beside **Chat messages to read**, and **Quick settings** has the same choice. With it on, the count covers replies only, so 10 means the last ten replies. It's off to begin with and works the same in the browser and on the server.
 
+## Group Companions {#group-companions}
+
+**1.7.0 preview:** With a [Roleplay group](../workspace/roleplay.md#group-turns) open, go to **Agents → Companions → In group chats, run Companions**. **Once per turn** waits for the last speaker and also runs when **Let them talk** ends. New installs start here. Existing setups keep **Every reply**, which can mean paying for each speaker.
+
+Use **In group chats** in a Companion's full editor to override that choice. Use **Run for** to pick members and **Skip the Narrator** to leave the GM out. A note only reaches members who heard everything it used. Look for **Private** on a whisper.
+
+Try **Library → Add agent** and switch on **Group Scene Recap** for a summary, or **Group Spotlight** to see who's gone quiet. Both run once per turn. In your own Agent prompts, `{{speakers}}` lists the turn in order, `{{nextSpeaker}}` is empty on the last speaker and `{{isLastSpeaker}}` then returns `true`. Use `{{whisperTargets}}` for the audience and `{{directorReason}}` for the Scene Director's choice.
+
 ## History and visibility
+
+**1.7.0 preview:** In the **Companion** panel, expand **What the chat model sees**. Choose history, current notes or both. Tap **?** for the explanation beside each choice. **Keep this companion out of the chat prompt** pauses sharing across your chats. It keeps your choices and the Companion still runs, so switch it off separately if you're trying to save requests.
 
 Open the **Companion panel** from its floating or top-bar button. **Search companions and notes** filters the view without running anything. **More tools → Companion activity** shows what ran.
 

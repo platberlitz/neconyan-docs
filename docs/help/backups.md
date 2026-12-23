@@ -30,7 +30,7 @@ The expression **Export ZIP** covers the selected artwork set only. An image cha
 
 ## Download an account backup
 
-Open **Settings → Cache & Account → Account Settings → Account**, then use **Download Backup**. Once accepted, the backup keeps running if you close the page. The server needs enough free space to write the archive.
+Open **Settings → Cache & Account** in 1.6.2 or **Settings → Account & data** in the 1.7.0 preview. Under **Account Settings → Account**, use **Download Backup**. Once accepted, the backup keeps running if you close the page. The server needs enough free space to write the archive.
 
 Return to the account controls and use **Choose a saved account backup**, then **Download saved backup**, to recover completed work. **Stop backup** asks the server to cancel it.
 
@@ -69,6 +69,10 @@ Export before updating or moving devices. Newer builds provide **Server → Upda
 **Uninstalling removes the app's private data.** See [Android installation](../start/android.md#update-without-losing-your-library) for the update steps. The same backup-first rule applies before replacing or removing the standalone iPhone app.
 
 ## Restore deliberately
+
+**1.7.0 preview:** For a deletion, try the [Litterbox](litterbox.md) first. For older card fields or a previous version of a lorebook or preset, check [Time Machine](litterbox.md#time-machine).
+
+A complete account restore from a ZIP or folder in 1.7.0 includes Meownuscript, Boxes & Kitties and the Litterbox. Items in the restored Litterbox get their full time again. Treat an archive as private even after you've emptied the Litterbox on the account.
 
 [Import & Restore](../start/imports.md) selects particular libraries from a compatible folder or ZIP. It doesn't blindly restore every setting in an account archive. Individual formats have their own import controls.
 

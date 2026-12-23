@@ -31,7 +31,7 @@ A prompt may be evaluated during preview, preparation or a retry. So an incremen
 
 ## In Roleplay prompts
 
-Ordinary Roleplay replies build their prompts in the browser, where every store works. A few kinds of reply build theirs on the server instead: Conversation replies, Deep Swipe replacements, protected Guided corrections and replies with a selected Notebook context. The rules below apply to those replies.
+Ordinary Roleplay replies build their prompts in the browser, where every store works. A few kinds of reply build theirs on the server instead: Conversation replies, Deep Swipe replacements, protected Guided corrections and replies with a selected Notebook context. The rules below cover 1.6.2. In the **1.7.0 preview**, [Conversation](../workspace/conversation.md#reply-notes) can pass unsupported macros on as typed. Seeing the text in a reply doesn't mean a variable was saved.
 
 On the server, local variable writes made while preparing the prompt are saved together with the accepted reply. A failed request doesn't save them, and recovering a reply that already finished doesn't repeat them.
 

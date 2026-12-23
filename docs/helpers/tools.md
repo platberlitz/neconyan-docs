@@ -29,6 +29,8 @@ Included code updates with Neconyan. Third-party extensions you install separate
 
 Prompt reconstruction and dry diagnostics don't generate replies. Prompting Lab's model comparisons and optional analysis make real requests. Read the action before running a batch.
 
+**1.7.0 preview:** Looking for **Token ledger** in Prompting Lab? Open **Token log**.
+
 On phones, Prompting Lab and World Info Lab use visible section buttons instead of a section dropdown. Tap a section to open its controls without opening the keyboard.
 
 ### Quick Replies
@@ -73,6 +75,10 @@ With **Auto send** on, a choice from **CYOA Choices with Skill Checks** or **Doo
 
 ## Lore and saved work
 
+**1.7.0 preview:** For a missing character, lorebook or preset check **Characters & Lore → Card & Lorebook Time Machine**. **In the Litterbox** means you can **Compare**, then **Open Litterbox** to recover the original. A snapshot can't recreate a missing character file. See [what you can restore and when versions disappear](../help/litterbox.md#time-machine).
+
+For an extension's settings, choose a **Settings backup → Open this backup**, find the extension and check the saved values before **Restore this block**. It replaces that block, then reloads. You can read Quick Reply backups here again too.
+
 **Pawthfinder** chooses relevant lore with a separate decision model. In its settings, choose a **Jev / decision model preset**, then connect its endpoint or a saved profile. Jev scores which entries to retrieve. Summary writing still uses your chat model. **Decision protocol** must match the provider's decision endpoint or chat-completion service.
 
 From 1.5.6, the presets include Nano-GPT's decision models, such as Jev, Kev, d3 and SubQ. A Nano-GPT preset fills in its address and model. Save your Nano-GPT key under **API key for this endpoint**. It needs Nano-GPT API access and credits.
@@ -107,6 +113,10 @@ With the **GPT Image (OpenAI)** provider, **Model** accepts a model ID the proxy
 
 From 1.5.6, Quick Image Gen can also use **PixAI**. Under **Image Provider & Output**, set **Provider** to **PixAI** and paste your key into **PixAI API Key**. Keys need a PixAI membership. Create one under **My API Keys** in your pixai.art profile's API settings, or email api@withpixai.art. PixAI charges for every image from your PixAI balance, so check your credits before a batch.
 
+### PixAI models and LoRAs in 1.6.2
+
+For Tsubaki 3.5 and **Add LoRA**, see the [1.7.0 preview](#image-providers).
+
 **Model** offers **Tsubaki.3 (default)**, **Tsubaki.2**, **Haruka v2** and **Hoshino v2**. For anything else, choose **Custom model version ID** and type the **Model version ID**, which is the last number in that model version's address on pixai.art. From 1.5.7, **Mode** offers **Pro** (default) and **Ultra** for Tsubaki.3, and **Lite**, **Standard** (default), **Pro** and **Ultra** for Tsubaki.2. Other models don't offer modes. Some modes need a higher PixAI plan. Steps, CFG and sampler only apply to Haruka v2 and Hoshino v2, the SDXL models. Width and height snap to the nearest size PixAI supports.
 
 From 1.5.7, **LoRAs** takes PixAI LoRA version links or IDs for the selected model, separated by commas. Add `:0.5`, for example, after an entry to change its weight. The range is 0 to 1 and leaving the weight out uses 1. How many LoRAs you can use depends on your PixAI plan and model. **Negative Prompt** sends what to avoid separately from the main prompt.
@@ -115,15 +125,54 @@ From 1.5.7, **LoRAs** takes PixAI LoRA version links or IDs for the selected mod
 
 Speech, captioning, translation, attachments and galleries each have their own settings. A working text connection doesn't set all of them up for you.
 
+### Try pictures outside a chat {#image-sandbox}
+
+**1.7.0 preview:** Turn on **Quick Image Gen**, set up an image provider, then open **Characters & Lore → Image Sandbox** or press **Sandbox** in Quick Image Gen.
+
+1. Type a prompt. Press **Generate** for one picture or **+ Queue** to line up more. Up to 50 can wait. **Stop** pauses the queue and keeps finished pictures.
+2. In **Variations**, try `[sunrise|sunset]` in your prompt. Compare the results side by side. Ordinary **Generate** sends the brackets as written. Variations can combine two settings for up to 24 pictures, with confirmation above four. Paid services charge for each picture.
+3. In **Fine-tuning**, choose **Save as configuration** or **Apply to Quick Image Gen** to take your settings back. Only **Insert into chat** puts a picture in the chat.
+
+**Add to Gallery** starts on. The Gallery keeps the newest 50 pictures. Switch it off for experiments and save any you want before reloading the page.
+
+### Set up an image provider {#image-providers}
+
+**1.7.0 preview:** Quick Image Gen saves the prompt, negative prompt, style and size with each configuration. Check these before reusing one.
+
+- **Kie.ai**: Paste your **Kie.ai API Key**, then pick a model. Editing needs an input image. Reference pictures go to Kie.ai. **Stop** ends your wait, but a running job can still finish and cost credits.
+- **CivitAI**: Check **Model URN** for SD 1.5 or SDXL, including Pony and Illustrious. You don't need a separate server plugin.
+- **NanoGPT**: **Negative Prompt** is greyed out and isn't sent.
+- **Nanobanana (Gemini)**: **Nano Banana Pro** stays the default. **Nano Banana 3** needs a paid Gemini key and offers 8K. You can use up to 14 reference images. For a proxy you can enter its own model name and use an address ending in `/v1`.
+- **PixAI**: Try **Tsubaki 3.5** or **Tsubaki 3.5 Flash**. Use **Add LoRA** for each style or character adjustment, one per row in place of the earlier comma-separated list. You can redraw, repaint, extend or use a **Toolbox** edit on a PixAI picture.
+
+### Let the model send a picture {#automatic-images}
+
+**1.7.0 preview:** Open **Quick Image Gen → Automation → Let the AI generate images**. It starts off. You need Chat Completion with function calling, which lets the model ask a tool to draw something. With it on, a Roleplay or Conversation reply can request one picture using your current image configuration. Each can cost money.
+
+!!! warning "Server replies skip the picture review"
+    A browser Roleplay reply follows **Review before generating**. Server Roleplay attaches the picture without that review. In Conversation the picture follows the text, and **Image Cooldown** doesn't limit these requests. Leave the switch off if you need to approve every picture.
+
 ### Images in replies
 
-**Settings → Appearance → Avatar & Chat Styles** holds **Don't send chat images to the model**. It keeps image files and their saved descriptions out of new automatic replies across the account. Pictures stay visible and existing message text stays text. **Review chat images** opens the review panel for the open chat. There, each image can be set to **Send the image**, **Show only** or **Use a description**. In Roleplay there's also **Remove from message**. The account setting and a chat's or branch's own setting override the individual choices.
+**Settings → Appearance → Avatar & Chat Styles** (1.6.2) or **Settings → Privacy & alerts → Privacy** (1.7.0 preview) holds **Don't send chat images to the model**. It keeps image files and their saved descriptions out of new automatic replies across the account. Pictures stay visible and existing message text stays text. **Review chat images** opens the review panel for the open chat. There, each image can be set to **Send the image**, **Show only** or **Use a description**. In Roleplay there's also **Remove from message**. The account setting and a chat's or branch's own setting override the individual choices.
 
 Quick Image Gen's **Generated images in replies** chooses what a new picture does: **Show only**, **Use a description** or **Send the image**. **Use a description** sends the prompt that made the picture, as text. A new Roleplay picture defaults to **Show only**. A Conversation picture defaults to **Send the image**. **Library images in replies** defaults to **Send the image** and offers **Use a description**, which sends the library image's saved description. Sending an image also needs **Send inline media** and a connection that accepts images.
 
 See [Roleplay](../workspace/roleplay.md#images-in-replies) for the per-message controls, [Conversation](../workspace/conversation.md#review-image-input) for its review panel, and [Something went wrong](../help/troubleshooting.md#image-input-needs-attention) for repair and recovery.
 
+### Draw a set of expressions {#draw-expressions}
+
+**1.7.0 preview:** In **Character Expressions → Sprites**, choose a person, then **Generate base**. With a Quick Image Gen provider that can edit a reference picture, the other faces use this neutral picture. Otherwise each uses the description alone. Check the base before paying for a batch.
+
+Use **Extra art cues** for this character's scarf or scar. **Art cues for every character** goes into every new sprite here. Choose **Batch generate expressions** and try **Core 6** first. The server draws one at a time, so you can leave the page. Use **Pause**, **Resume**, **Cancel** or **Retry failed** on the queue.
+
+Under **More image tools → Boxes & Kitties**, choose **Copy to Library** or **Copy from Library** to share faces with the [Workshop](../workspace/boxes-and-kitties.md). Check how the 28 chat moods match the 14 tabletop faces. One member inside a shared card can't be copied this way. **Replace pictures that are already there** overwrites them permanently. **Export ZIP** first.
+
+On a phone, sprites sit beside the text. Tap one, drag its handle and use **Left** or **Right**, then **Done**. **Phone sprite size** and **Sprite side** under **Display and choices** apply across pictures. Ripple keeps its own portrait.
+
 ### Separate expression sets for a shared card
+
+The following layout and generation choices are for 1.6.2.
 
 Open a chat, then **Characters & Lore → Character Expressions**. The image list is the **Expression images** section. Under **Character in this card**, use **Add character** to give each person in a multi-character card a separate expression set. **Whole card** selects the shared set. These sets are separate from group-chat membership and the card's avatar.
 
@@ -148,6 +197,8 @@ These are measurements from the project's ARM test server, not promises. Backgro
 **Display and choices → Show expressions in phone chat** shows each reply's saved expression above its text on phones. It works in any chat style, including styles that hide ordinary avatars. Ripple keeps its side portrait. The switch only changes the display and doesn't reclassify messages.
 
 ## Find characters or diagnose a problem
+
+**1.7.0 preview:** Paste a Wyvern character link in BotSearcher to bring in the card and lorebook. See [Import from URL](../start/imports.md#import-a-character-card) for portraits and supported addresses.
 
 **BotSearcher** searches supported card sources. Available filters, accounts and downloads depend on the source site. An external site can fail even when your model connection works. A failed JannyAI link import names its reason, such as a missing login on the server or a hidden card definition. Logging in to JannyAI in your own browser doesn't count. Use **Refresh status** or **Open JannyAI login window** in BotSearcher.
 

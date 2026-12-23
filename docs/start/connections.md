@@ -20,6 +20,8 @@ An endpoint is the address of a service Neconyan can send requests to. 'OpenAI-c
 
 ## Make the first connection
 
+**1.7.0 preview:** On a computer, saved connections run across the top. Choose the provider on the left and the model on the right. For **Custom (OpenAI-compatible)**, enter the address before choosing the model.
+
 1. Open **Connections**. On a phone, open the workspace navigation first.
 2. Select the API type and provider that match the service you're using.
 3. Enter its API key when required. Copy the key from that provider's account page, without extra spaces.
@@ -31,6 +33,16 @@ A model list that loads checks only part of the connection. A real reply confirm
 
 !!! miso "Miso"
     Try a tiny request first: 'Give me one cosy scene idea.' Once that works, we can add your lorebook.
+
+### Connect a custom service {#custom-service}
+
+**1.7.0 preview:** Paste the full base URL under **Custom (OpenAI-compatible)**, then press Enter or leave the field. The model list loads automatically. Neconyan checks a different address without your saved key or extra headers until you press **Connect**. Check the address before you do. A service that needs a key even to list its models may give you nothing yet.
+
+Under **API Format**, pick what the service accepts. Check the path shown below it. **Chat Completions** is the default. **OpenAI Responses**, **Claude Messages** and **Google Gemini** are separate choices. Neconyan won't try each in turn.
+
+If you want to see the model's thinking, switch on **Request model reasoning**. For OpenAI or Anthropic, try the matching Responses or Messages format if your service offers it. **Additional Parameters → Thought Request** applies to Chat Completions. A model can still think without showing you the text.
+
+Read the line under the model picker before adjusting [Reasoning Effort](../workspace/model-settings.md#reasoning-effort). Some services only report which sampling controls work. A slider being available doesn't guarantee the service will use it.
 
 ## Find a model in a long list
 

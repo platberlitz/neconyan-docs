@@ -14,6 +14,10 @@ The captures use a disposable data root with demonstration data only: Calico Dar
 
 I used headless Playwright with Chromium at 1280x900 with a pixel ratio of 1 for desktop (saving 1280x900 pixels), and 393x852 with touch and mobile emulation enabled (`hasTouch` and `isMobile`) at a pixel ratio of 1.5 for phone viewport-only captures (saving 590x1278 pixels, never full-page), with reduced motion on. These are headless Chromium viewport captures, not physical-phone or Safari captures. I converted the PNG previews to WebP via `ffmpeg` (`libwebp`, quality 80, compression level 6) without resizing or compositing interface elements.
 
+### Litterbox preview for 1.7.0
+
+I added `desktop-litterbox.webp` (1280×900) and `phone-litterbox.webp` (393×852) from the Calico demonstration captures for [Neconyan #1336](https://github.com/platberlitz/Neconyan/pull/1336), reviewed on 24 December 2026. Both show seven items including 'Cosy evenings', 'Old maps' and 'Harbour town', with the timer at 30 days. I converted the original PNGs to WebP at their original sizes. These two are separate from the 1.6.x set above.
+
 ## Assistant artwork
 
 The nine portraits under `docs/assets/images/icons/` come from `public/img/neconyan/assistant-icons/`.

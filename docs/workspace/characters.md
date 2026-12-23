@@ -28,6 +28,16 @@ The editor uses **Basics**, **Definition**, **Greetings** and **Advanced** tabs.
 
 From 1.6.2, **Basics** has two name fields. **Display name** is the name in Characters, Home, Chats Archive, pickers and group member lists. **Character name ({{char}})** is the name used in chats, prompts, greetings and group speakers, and by Conversation, Agents, Catelier and Mewmory. Leave it blank to use the display name. Renaming the display name leaves existing chat messages under the character name they were written with. Catelier has both fields under **Identity**, and Chub and JanitorAI imports fill them from the listing name and the card's own name. The token counts beside the fields show how much text those fields contain. They aren't the size of the complete model request.
 
+## Play several characters on one card {#cast}
+
+**1.7.0 preview:** Open **Basics → Cast** under **Character name** in the Classic Editor, or **Identity → Cast** in [Catelier](../helpers/catelier.md). This is for one card that plays several people. For separate cards taking turns, make a [Roleplay group](roleplay.md#group-turns).
+
+1. Choose **Add character**. If the name already says 'Kit & Mira', try **Set up cast** to split it for you. You can have up to eight people, each with up to four comma-separated aliases.
+2. Press a portrait to **Link solo card**. **Matched by name** means there's a single match in your library but no link yet. For **Solo card not found**, choose **Relink** or **Unlink**.
+3. Use **Move up** or **Move down** to put them in [the order your greeting uses](../macros/characters.md#cast-names). The Classic Editor saves as you go. In Catelier, finish with **Review & save**.
+
+Relationship Tracker uses the solo portrait for each member. In **Dialogue Colors**, use **Refresh cast colours** to copy the solo colours again if you've changed them.
+
 ## What each card field does {#card-fields}
 
 Each field below is sent to the model in its own place in the request. In Chat Completion presets, **Presets → Prompts** shows where. The matching [macro](../macros/index.md) lets you place a field yourself.
@@ -54,7 +64,7 @@ Each field below is sent to the model in its own place in the request. In Chat C
 {{char}}: Only if you're carrying the bags. I carried them last week. And the week before.
 ```
 
-Neconyan adds a missing `<START>` at the very beginning. **Settings → Chat & Writing → Chat & messages → Prompts → Example messages** decides whether examples are sent:
+Neconyan adds a missing `<START>` at the very beginning. Find **Example messages** under **Settings → Chat & Writing → Chat & messages → Prompts** in 1.6.2 or **Settings → Chat → Character prompts** in the 1.7.0 preview. It decides whether examples are sent:
 
 - **Gradual push-out** includes them only while there's room, so they drop out as the chat grows.
 - **Always include examples** keeps them in every request.
@@ -110,6 +120,8 @@ From 1.5.6, each row in the bottom bar's persona picker has a pencil at its righ
 Check the active persona when a conversation seems wrong. Each persona has its own Conversation histories, and persona information can also affect prompts in Roleplay.
 
 Each persona can keep its own expression set, separate from the character's set. See [Included tools](../helpers/tools.md#separate-expression-sets-for-a-shared-card) for the setup and background classification.
+
+**1.7.0 preview:** To come back as the last persona you wrote as, go to **Persona** (**Edit** on a phone), then **More → Settings → Reopen chats with the persona from my last message**. It starts off. Leave **Auto-lock a chosen persona to the chat** off if you switch often. Chat, character and group locks still win. If you haven't sent a message or that persona's gone, you get the usual default.
 
 ### Scenario Notes
 

@@ -6,6 +6,9 @@ quote: "Let the scene read like a scene. I promise the dramatic pauses remain en
 
 # Story Mode
 
+!!! info "This is the 1.6.2 view"
+    On the 1.7.0 preview, choose [Meownuscript](meownuscript.md) instead. Use **Turn this chat into a story** to keep the open chat, or **Start a blank story** to write without a character.
+
 Story Mode shows a saved chat as continuous, manuscript-style writing. Use it when you want to read or develop a scene without the ordinary message-bubble layout.
 
 === "Computer"

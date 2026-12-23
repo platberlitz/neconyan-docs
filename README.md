@@ -2,11 +2,15 @@
 
 The official Neconyan documentation, built with [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/).
 
-I want you to get a reply before you need to understand every setting. The guides start with that, then cover the four chat modes, writing tools and helpers. The macro reference and extension tutorials hold the detail you can come back to later.
+I want you to get a reply before you need to understand every setting. The guides start with that, then cover the different ways to chat, write and play. The macro reference and extension tutorials hold the detail you can come back to later.
 
 Miso, Taro and Nori explain things in their own voices. You can choose each guide’s male, female or neutral appearance independently. Their dialogue is written documentation; reading it doesn’t call a model.
 
-The site includes 55 pages, a reference for 201 registered macros, real demonstration screenshots and a downloadable extension starter. I reviewed the changed guides for [Neconyan 1.6.2](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.2) on 4 December 2026, released at [`add3940d`](https://github.com/platberlitz/Neconyan/tree/add3940d5a050cac286642d84f200fa59e2648e8). This refresh adds the Agents page's three tabs and lighter starter set, separate display and character names, Catelier's reference lorebooks and web search, sound effects in Dialogue Colors, the data folder claim being released on shutdown, **Install for all users** for extensions from a Git address, and smaller fixes for swipes on phones, Pawthfinder on saved connections and Scratchpad's Review. They mark what needs 1.6.2. The Agents and Catelier screenshots were refreshed for 1.6.2 on 4 December 2026, Scratchpad comes from 29 November 2026 and the rest of the workspace set comes from 27 November 2026. The macro catalogue retains its reviewed 7 October snapshot. The Scene Note starter and extension styling guide carry the accent button guidance; the other extension examples retain their reviewed 7 October snapshots.
+The site includes 59 pages, 31 demonstration screenshots, a reference for 201 registered macros and a downloadable extension starter. I've reviewed the changed guides for the **unpublished Neconyan 1.7.0 staging candidate** against source [`4d547734`](https://github.com/platberlitz/Neconyan/tree/4d5477344c6390d22f32878fc9549fd300d192a5) on 24 December 2026. [1.6.2](https://github.com/platberlitz/Neconyan/releases/tag/v1.6.2) is still the latest published release.
+
+This refresh adds [what's coming to main in 1.7.0](docs/help/upcoming.md), including Meownuscript, Boxes & Kitties, Litterbox recovery and changes to group chats, character cards, helpers, images, Settings and model connections. I've marked the changes in the guides so you can still follow them on 1.6.2.
+
+The Litterbox screenshots show staging. Agents and Catelier show 1.6.2, Scratchpad comes from 29 November 2026 and the rest of the workspace set comes from 27 November 2026. The macro catalogue retains its reviewed 7 October snapshot. The Scene Note starter and extension styling guide carry the accent button guidance; the other extension examples retain their reviewed 7 October snapshots.
 
 ## Preview locally
 

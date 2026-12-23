@@ -30,6 +30,8 @@ hide:
 
 ## What would you like to do?
 
+**On 1.6.2?** That's the latest published release. [What's coming in 1.7.0](help/upcoming.md) shows you what's on staging, including [recovering deleted chats](help/litterbox.md) and [where the settings moved](workspace/index.md#settings). Those changes haven't reached `main` yet.
+
 <div class="route-list" markdown>
 
 [**Get my first reply** <span>Set up Neconyan and start a chat.</span>](start/index.md)

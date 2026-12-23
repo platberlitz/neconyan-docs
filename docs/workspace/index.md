@@ -8,6 +8,8 @@ quote: "The chat gets the space. Everything else lives close enough to reach whe
 
 Home is the starting point for your characters, recent work and connection setup. On a computer, the workspace sidebar stays beside the main area. Use **Collapse sidebar** at its top to turn it into an icon rail. The arrow expands it again. The collapsed rail keeps a clear gap between its groups and centres its icons. On a phone, open the workspace navigation when you need another page, then return to the chat.
 
+**1.7.0 preview:** On Home, expand **Featured roleplay character** and choose **Open Mecha-Kris** if you'd like his card, the 49 entries in **Mecha-Kris’ World** and 28 expression sprites. They're only installed when you open him. Deleting him later sticks.
+
 ## Choose a mode
 
 | Mode | What you work with | Good for |
@@ -17,7 +19,9 @@ Home is the starting point for your characters, recent work and connection setup
 | [Meower](meower.md) | A private character timeline with posts and reactions | Seeing your cast interact in a social feed |
 | [Story Mode](story-mode.md) | A continuous manuscript view of a chat | Reading and writing without ordinary message bubbles |
 
-Conversation keeps its own histories, so switching there opens a separate conversation. Story Mode changes how the current chat is displayed.
+Conversation keeps its own histories, so switching there opens a separate conversation. Story Mode changes how the current chat is displayed in 1.6.2.
+
+**1.7.0 preview:** Choose [Meownuscript](meownuscript.md) in place of Story Mode to write a manuscript, even without a character. For a tabletop adventure with a Game Master, open [Boxes & Kitties](boxes-and-kitties.md). To recover a deleted chat, look for [Litterbox](../help/litterbox.md) below **Chat Archive**.
 
 ## Where things live
 
@@ -36,13 +40,32 @@ The **Fine-tuning** area contains model presets, sampling, formatting, regex scr
 
 ### Open Gallery {#gallery}
 
-From 1.5.6, **Gallery** sits in the **Workspace** section just above **Chat Archive**. On a phone, open the workspace menu first. You can also find it with **Search**, or choose it under **Settings → Appearance → Quick Access Shortcuts** for a top-bar button. In 1.5.5 it's only inside Quick Image Gen.
+From 1.5.6, **Gallery** sits in the **Workspace** section just above **Chat Archive**. On a phone, open the workspace menu first. You can also find it with **Search**, or choose it under **Settings → Appearance → Quick Access Shortcuts** (1.6.2) or **Settings → Layout → Quick Access Shortcuts** (1.7.0 preview) for a top-bar button. In 1.5.5 it's only inside Quick Image Gen.
 
 Gallery opens over the page you're on, and closing it leaves your draft and open page as they were. It lists this browser's Quick Image Gen history and the pictures saved in Scratchpad for your account, including older sessions. An empty Gallery offers **Generate image**, which opens Quick Image Gen's prompt without sending anything. **Clear local history** clears this device's Quick Image Gen history and keeps the saved Scratchpad pictures. If Quick Image Gen is switched off, the shortcut opens Extensions so you can turn it on.
 
 From 1.5.7, press **Delete** at the top right of a picture and confirm to remove just that picture. To remove several, choose **Batch Edit**, select the pictures, then choose **Delete selected** and confirm. **Done** leaves Batch Edit. Removing a Scratchpad picture from Gallery keeps the original in its saved reply.
 
 ## Settings {#settings}
+
+### 1.7.0 preview {#170-preview}
+
+**Settings** remembers where you were. Try the search with an older label such as 'UI Theme' to find **Theme**, or press **Help me choose** to ask Miso. There are six tabs:
+
+| Tab | Where to look |
+| --- | --- |
+| **Appearance** | Theme, Chat style, Fonts, panels and colours |
+| **Layout** | Simple Mode, page tours, shortcuts, Moving UI, **On this computer** and **On this phone** |
+| **Chat** | Sending messages, handling characters, **Character prompts** and auto-swipe |
+| **Privacy & alerts** | **Privacy** for chat images and outside media, **Notifications** for alerts |
+| **Account & data** | Account Settings, Import & Restore, [Device sync](../help/device-sync.md), [Litterbox](../help/litterbox.md), storage and memory saving |
+| **Advanced** | **Reply streaming** for where replies are written, phone streaming options, autocomplete and developer settings |
+
+The welcome screen, Miso's settings help and bundled tools such as Macro Enhanced, Prompting Lab, World Info Lab and Time Machine now have translations in all 17 languages. Names you gave things stay as you typed them.
+
+If **Advanced** is missing, choose **Show all features** in the sidebar. Simple Mode hides it.
+
+### 1.6.2
 
 **Settings** sorts its drawers into five tabs. On a phone, a **Settings category** list replaces the tabs.
 
@@ -68,7 +91,7 @@ Press **X** on a button to hide it from the sidebar. While you're editing, it st
 
 The **Quick Actions** group in the workspace sidebar holds shortcuts you choose yourself. To add one:
 
-1. Open **Settings → System & Device → Desktop → Desktop Quick Actions**, or use **Mobile** on a phone.
+1. In 1.6.2 open **Settings → System & Device → Desktop → Desktop Quick Actions**, or use **Mobile** on a phone. In the 1.7.0 preview look under **Layout → On this computer** or **On this phone**.
 2. Type at least two characters of a page, setting or tool name in the search box.
 3. Choose the result to add it.
 
@@ -80,7 +103,7 @@ The desktop and phone lists are separate, and they are saved in this browser rat
 
 ## Keep the sidebar simple
 
-Simple Mode is opt-in. Existing accounts keep their current layout. On a new account, Nori asks **Want to keep things simple?** before the First paws tour. **Yes, keep it simple** turns on Simple Mode and shortens the tour. **No, show me everything** keeps the full sidebar. You can also use **Settings → Appearance → Simple Mode** later.
+Simple Mode is opt-in. Existing accounts keep their current layout. On a new account, Nori asks **Want to keep things simple?** before the First paws tour. **Yes, keep it simple** turns on Simple Mode and shortens the tour. **No, show me everything** keeps the full sidebar. You can also use **Settings → Appearance → Simple Mode** (1.6.2) or **Settings → Layout → Simple Mode** (1.7.0 preview) later.
 
 !!! info "Changed in 1.5.6"
     The Simple Mode sidebar, the short Connections page, **Memory**, **Updates** and the shorter tour below came in [Neconyan 1.5.6](https://github.com/platberlitz/Neconyan/releases/tag/v1.5.6). I've reviewed this section against that release at commit **d3f33f5d** on 19 November 2026. In 1.5.5, Simple Mode only hides sidebar buttons.
@@ -139,7 +162,7 @@ From 1.6.0, **What's new** at the end of **Home → Home layout** shows what cha
 
 Home offers **Replay First paws tour**. Several full-page tools also have a character-led Tour. Follow the highlighted controls yourself. The tour explains the next action while you keep control of the page.
 
-Look beside a page's heading for **Tour**, with its expandable description below. Dismissing a tour invitation leaves the description and Tour button available. **Settings → Appearance → Page tours** lets you restore invitations or separately hide all tour buttons.
+Look beside a page's heading for **Tour**, with its expandable description below. Dismissing a tour invitation leaves the description and Tour button available. **Settings → Appearance → Page tours** (1.6.2) or **Settings → Layout → Page tours** (1.7.0 preview) lets you restore invitations or separately hide all tour buttons.
 
 On a phone, a sheet or panel may take the full screen. Use its Back or close control to return to the chat. Opening every panel at once is rarely helpful on a small display.
 

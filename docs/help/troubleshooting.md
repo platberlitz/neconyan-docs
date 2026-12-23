@@ -135,13 +135,17 @@ This message means a prompt built on the server uses a macro that only works in 
 The {{name}} macro is browser-only in Macro Enhanced and cannot run in a server prompt. Remove it or use a supported core macro.
 ```
 
-Ordinary Roleplay replies build their prompts in the browser and can use it. Conversation replies, Deep Swipe replacements, protected Guided corrections and Roleplay replies with a selected Notebook context build theirs on the server, so the reply stops before anything is sent to the model. That includes an ordinary reply when **On the server** is selected under **Settings → Chat & Writing → Chat & messages → Replies → Where replies are written**. To fix it, find the named macro in the card, preset, lorebook entry or message. Replace it with a core macro, or remove it. See [Macro Enhanced in Roleplay prompts](../macros/index.md#macro-enhanced-in-roleplay-prompts) for what still works.
+**1.7.0 preview:** [Conversation](../workspace/conversation.md#reply-notes) can send the unsupported macro as typed. If your character starts quoting your macro, replace it with plain text. For Roleplay, check **Settings → Advanced → Reply streaming → Where replies are written**.
+
+In 1.6.2, ordinary browser Roleplay replies can use it. Conversation replies, Deep Swipe replacements, protected Guided corrections and Roleplay replies with a selected Notebook context build theirs on the server, so the reply stops before anything is sent to the model. That includes an ordinary reply when **On the server** is selected under **Settings → Chat & Writing → Chat & messages → Replies → Where replies are written**. To fix it, find the named macro in the card, preset, lorebook entry or message. Replace it with a core macro, or remove it. See [Macro Enhanced in Roleplay prompts](../macros/index.md#macro-enhanced-in-roleplay-prompts) for what still works.
 
 ## The page freezes after a reply in a long chat
 
 Before 1.3.0, a long chat with a lot of Agent history could freeze the page for minutes after each reply, long enough for Android to close the app. Update to 1.3.0, then try the chat again. If it still freezes, collect a report as described below.
 
 ## A chat or note seems missing
+
+**1.7.0 preview:** If you deleted a chat, check [Litterbox](litterbox.md). Restore the character or group first if it's missing too. Notes have their own **Trash** in Notebooks. A whole deleted notebook can't be recovered there.
 
 Confirm the server address and account. An Android installation and a computer installation have separate data unless you've transferred it. In Conversation, also check the persona and branch.
 
@@ -173,7 +177,11 @@ If a saved ZIP import asks for its archive again after reinstalling, select the 
 
 Copying data folders into an installation by hand can break the records Neconyan uses to track saved files, even when the chat text is fine.
 
-1. Open **Settings → System & Device → Import & Restore → Repair transferred data**.
+**1.7.0 preview:** Press **Review changed files** on the error, or open **Settings → Account & data → Import & Restore → Repair transferred data**. The error checks just that chat and its cards. **Check the whole library** looks further.
+
+Under **Changed outside Neconyan**, tick only files you recognise and want to accept as they are now. Press **Back up selected and repair**. Anything unticked stays protected. For files under **Needs attention**, follow the advice on the row and check again. Repair can't recreate missing text. If you copied the entire library, open **Repair the whole library instead** and follow steps 2 to 4 below.
+
+1. In 1.6.2, open **Settings → System & Device → Import & Restore → Repair transferred data**.
 2. Press **Check transferred data** and read the report. Nothing changes yet.
 3. Press **Back up and repair**. Neconyan backs up your chats, character cards, groups and tracking records first, then accepts the files on disk.
 4. Press **Reload repaired account** before opening or saving chats.
@@ -184,7 +192,7 @@ For future transfers, use **Import Folder** or **Import Backup ZIP** instead of 
 
 ## Image input needs attention
 
-An image input notice means a saved picture can't join new automatic replies yet, usually because its choice needs review or the referenced file changed. Open **Settings → Appearance → Avatar & Chat Styles → Review chat images**, or click the **Review needed before replying** notice itself.
+An image input notice means a saved picture can't join new automatic replies yet, usually because its choice needs review or the referenced file changed. Open **Settings → Appearance → Avatar & Chat Styles → Review chat images** (1.6.2) or **Settings → Privacy & alerts → Privacy → Review chat images** (1.7.0 preview), or click the **Review needed before replying** notice itself.
 
 A refused reply built in the browser now shows that notice too, and a nested or group call shows one notice rather than several. Each new Send can still show its own notice. Deep Swipe and Guided Correction don't add a second error toast for the same refusal, and Prompt Manager's background prompt count ignores it instead of raising a hidden error. Opening the review doesn't save the current chat first; it opens the chat that was refused.
 
